@@ -1,0 +1,12 @@
+@import 'src/utils/utils.scss';
+
+.header-padding {
+  padding-top: 105px;
+
+  @media(max-width: $desktop) {
+    padding-top: 169px;
+  }
+  @media(max-width: $tablet) {
+    padding-top: 55px;
+  }
+}

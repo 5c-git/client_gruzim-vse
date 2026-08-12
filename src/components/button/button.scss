@@ -1,0 +1,59 @@
+@import 'src/utils/utils.scss';
+
+.button {
+  display: inline-flex;
+  min-width: 264px;
+  min-height: 50px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 5px;
+  padding-right: 10px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  border: 0;
+  border-radius: 10px;
+  font-family: $main-font;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-decoration: none;
+  color: $black;
+  background-color: $beige;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 1px -2px, rgba(0, 0, 0, 0.14) 0px 2px 2px 0px, rgba(0, 0, 0, 0.12) 0px 1px 5px 0px;
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    box-shadow 0.3s;
+  text-transform: uppercase;
+  outline: none;
+  cursor: pointer;
+
+  &:disabled {
+    color: $grey-3;
+    background-color: $grey;
+    cursor: not-allowed;
+  }
+
+  &:not(:disabled):hover {
+    @media(min-width: $desktop-only) {
+      color: $white;
+      background-color: $black;
+      box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 4px -1px, rgba(0, 0, 0, 0.14) 0px 4px 5px 0px, rgba(0, 0, 0, 0.12) 0px 1px 10px 0px;
+    }
+  }
+
+  &--transparent {
+    border: 1px solid $grey;
+    color: $black;
+    background-color: transparent;
+    transition: border-color 0.3s;
+
+    &:not(:disabled):hover {
+      @media(min-width: $desktop-only) {
+        color: $black;
+        background-color: transparent;
+        border-color: $black;
+      }
+    }
+  }
+}

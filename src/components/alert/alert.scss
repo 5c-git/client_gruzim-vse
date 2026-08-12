@@ -1,0 +1,112 @@
+@import 'src/utils/utils.scss';
+
+.alert {
+  position: relative;
+  width: 445px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 0;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+  @media(max-width: 767px) {
+    width: 100%;
+  }
+
+  &:before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    content: '';
+  }
+
+  &__container {
+    padding-top: 25px;
+    padding-right: 30px;
+    padding-bottom: 25px;
+    padding-left: 30px;
+  }
+
+  &__close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: $black;
+    background-color: transparent;
+    transition: color 0.3s;
+    cursor: pointer;
+
+    &:focus {
+      outline: none;
+    }
+
+    &:before {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      background-color: currentColor;
+      content: '';
+      transform: rotate(45deg);
+    }
+
+    &:after {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      background-color: currentColor;
+      content: '';
+      transform: rotate(-45deg);
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+        color: $beige;
+      }
+    }
+  }
+
+  &__title {
+    margin: 0;
+    padding: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 35px;
+  }
+
+  &__text {
+    margin: 0;
+    margin-top: 5px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+  }
+
+  &--beige {
+
+    &:before {
+      background-color: $beige;
+      box-shadow: 0 0 120px rgba(219, 197, 140, 0.3);
+    }
+  }
+
+  &--bounce {
+    animation: bounce 0.6s;
+  }
+
+  &--back-bounce {
+    transition: opacity 2.5s;
+    opacity: 0;
+  }
+}

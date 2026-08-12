@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#231f20"><link rel="preload" href="./assets/fonts/YanoneKaffeesatz/YanoneKaffeesatz-700.woff" as="font" crossorigin="anonymous">
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="./assets/favicons/apple-touch-icon-57x57.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="./assets/favicons/apple-touch-icon-114x114.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="./assets/favicons/apple-touch-icon-72x72.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="./assets/favicons/apple-touch-icon-144x144.png" />
+<link rel="apple-touch-icon-precomposed" sizes="60x60" href="./assets/favicons/apple-touch-icon-60x60.png" />
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="./assets/favicons/apple-touch-icon-120x120.png" />
+<link rel="apple-touch-icon-precomposed" sizes="76x76" href="./assets/favicons/apple-touch-icon-76x76.png" />
+<link rel="apple-touch-icon-precomposed" sizes="152x152" href="./assets/favicons/apple-touch-icon-152x152.png" />
+<link rel="icon" type="image/png" href="./assets/favicons/favicon-196x196.png" sizes="196x196" />
+<link rel="icon" type="image/png" href="./assets/favicons/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="./assets/favicons/favicon-32x32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="./assets/favicons/favicon-16x16.png" sizes="16x16" />
+<link rel="icon" type="image/png" href="./assets/favicons/favicon-128.png" sizes="128x128" />
+<meta name="application-name" content="&nbsp;"/>
+<meta name="msapplication-TileColor" content="#FFFFFF" />
+<meta name="msapplication-TileImage" content="./assets/favicons/mstile-144x144.png" />
+<meta name="msapplication-square70x70logo" content="./assets/favicons/mstile-70x70.png" />
+<meta name="msapplication-square150x150logo" content="./assets/favicons/mstile-150x150.png" />
+<meta name="msapplication-wide310x150logo" content="./assets/favicons/mstile-310x150.png" />
+<meta name="msapplication-square310x310logo" content="./assets/favicons/mstile-310x310.png" />
+    <title>Грузим всё</title>
+  <link href="css/vendors.css" rel="stylesheet"><link href="css/bundle.css" rel="stylesheet"></head>
+  <body>
+<header class="header">
+  <div class="container">
+    <div class="header__mobile"><a class="header__logo" href="#"><img src="./assets/images/logo-header-tablet.svg" width="112" height="35" alt="Логотип «Грузим всё»"></a>
+      <button class="header__burger" type="button"><span></span></button>
+    </div>
+    <div class="header__wrapper"><a class="header__logo" href="#">
+        <picture> 
+          <source media="(max-width: 1169px)" srcset="./assets/images/logo-header-tablet.svg"><img src="./assets/images/logo-header-desktop.svg" width="81" height="77" alt="Логотип «Грузим всё»">
+        </picture></a>
+      <nav class="header__nav">
+        <ul class="header__list">
+          <li class="header__item header__item--sub"><a class="header__link" href="#"><span class="header__link-description">Цены <br>за 2021 <br>год</span>
+              <p class="header__link-text">Услуги</p></a>
+            <button class="header__sub-arrow" type="button"></button>
+            <div class="header__sub-container"> 
+              <button class="header__sub-back" type="button">Услуги</button>
+              <ul class="header__sub-list">
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Стандартные работы</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Грузчики на склад/производство</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Разгрузка машин/контейнеров</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Такелажные работы</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Квартирный переезд</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Грузчики на мероприятия (выставки / концерты)</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Деликатные грузчики (стекло/хрупкие конструкции)</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Вывоз строительного мусора</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Стройматериалы</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Упаковка</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Авто-транспорт</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="header__item header__item--sub"><a class="header__link" href="#"><span class="header__link-description">Как работаем, <br>вакансии <br>и др.</span>
+              <p class="header__link-text">О компании</p></a>
+            <button class="header__sub-arrow" type="button"></button>
+            <div class="header__sub-container"> 
+              <button class="header__sub-back" type="button">О компании</button>
+              <ul class="header__sub-list">
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Как мы работаем</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Вакансии</a></li>
+                <li class="header__sub-item"> <a class="header__sub-link" href="#">Контакты</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="header__item"><a class="header__link" href="#"><span class="header__link-description">Скотч, <br>лента, <br>коробки и др.</span>
+              <p class="header__link-text">Оформить заказ</p></a></li>
+          <li class="header__item"><a class="header__link" href="#"><span class="header__link-description">Возим <br>от 1 кг <br>до 20 тонн</span>
+              <p class="header__link-text">Транспорт</p></a></li>
+          <li class="header__item"><a class="header__link" href="#"><span class="header__link-description">Номера <br>всех <br>отделов</span>
+              <p class="header__link-text">Контакты</p></a></li>
+        </ul>
+      </nav>
+      <div class="header__contacts"> 
+        <ul class="header__contacts-list">
+          <li class="header__contacts-item"><a class="header__contacts-link" href="tel:+74957641634"><span class="header__link-description">Принимаем <br>заявки с 9 до 18. <br>грузим&nbsp;круглосуточно!</span>
+              <p class="header__contacts-text">+7 (495) 764-16-34</p></a>
+            <ul class="header__sub-list">
+              <li class="header__sub-item"> <a class="header__social-link social-link social-link--max" href="#" target="_blank" rel="noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-max"></use>
+                  </svg>
+                  <p class="header__social-description">Написать в MAX</p></a></li>
+              <li class="header__sub-item"> <a class="header__social-link social-link social-link--whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-whatsapp"></use>
+                  </svg>
+                  <p class="header__social-description">Написать в WhatsApp</p></a></li>
+              <li class="header__sub-item"> <a class="header__social-link social-link social-link--telegram" href="#" target="_blank" rel="noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-telegram"></use>
+                  </svg>
+                  <p class="header__social-description">Написать в Telegram</p></a></li>
+              <li class="header__sub-item"> <a class="header__social-link social-link social-link--viber" href="#" target="_blank" rel="noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-viber"></use>
+                  </svg>
+                  <p class="header__social-description">Написать в Viber</p></a></li>
+            </ul>
+          </li>
+        </ul>
+        <button class="header__button button js-order">Быстрый заказ</button>
+      </div>
+    </div>
+  </div>
+</header>
+    <main>
+<section class="header-padding"></section>
+<div class="breadcrumbs">
+  <div class="container">
+    <ul class="breadcrumbs__list">
+      <li class="breadcrumbs__item"><a href="#">Главная</a></li>
+      <li class="breadcrumbs__item"><a href="#">Вложенная</a></li>
+      <li class="breadcrumbs__item"><span>5 шагов для создания лучшего стартапа и 20 вдохновляющих примеров</span></li>
+    </ul>
+  </div>
+</div>
+      <div class="container">
+            <h1 class="title">Стандартные работы</h1>
+      </div>
+          <section class="content content--column">
+            <div class="container">
+              <div class="content__wrapper">
+                <div class="content__main">
+                      <section class="post-title">
+                        <p class="post-title__text">Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов.</p>
+                        <ul class="post-title__price-list">
+                          <li class="post-title__price-item">
+                            <p class="post-title__price-name">Стоимость</p><span class="post-title__dots"></span>
+                            <p class="post-title__price-vaue">300 ₽/час</p>
+                          </li>
+                          <li class="post-title__price-item">
+                            <p class="post-title__price-name">Минимальный заказ</p><span class="post-title__dots"></span>
+                            <p class="post-title__price-vaue">4 часа</p>
+                          </li>
+                          <li class="post-title__price-item">
+                            <p class="post-title__price-name">Каждый последующий час</p><span class="post-title__dots"></span>
+                            <p class="post-title__price-vaue">300 ₽/час</p>
+                          </li>
+                          <li class="post-title__price-item">
+                            <p class="post-title__price-name">Выезд за МКАД</p><span class="post-title__dots"></span>
+                            <p class="post-title__price-vaue">5 ₽/км </p>
+                          </li>
+                          <li class="post-title__price-item">
+                            <p class="post-title__price-name">Упаковочные материалы</p><span class="post-title__dots"></span>
+                            <p class="post-title__price-vaue"><a class="post-title__price-link" href="#">Выбрать</a></p>
+                          </li>
+                        </ul>
+                        <div class="post-title__warning">
+                          <p class="post-title__text">Блок важного уведомления или пояснения по услуге, на который стоит обратить внимание и учесть при ее заказе.</p>
+                        </div>
+                      </section>
+                      <section class="article">
+                        <h2>H2 Заголовок</h2>
+                        <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной <a href="#">команды профессионалов</a>. </p>
+                        <h3>H3 Заголовок</h3>
+                        <ol> 
+                          <li>Пункт списка 1</li>
+                          <li>Пункт списка 2</li>
+                          <li>Пункт списка 3</li>
+                          <li>Пункт списка 4</li>
+                          <li>Пункт списка 5</li>
+                        </ol>
+                        <p><a href="#">Digital-агентство 5 УГЛОВ</a> оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                        <h4>H4 Заголовок</h4>
+                        <ul> 
+                          <li>Пункт списка 1</li>
+                          <li>Пункт списка 2</li>
+                          <li>Пункт списка 3</li>
+                          <li>Пункт списка 4</li>
+                          <li>Пункт списка 5</li>
+                        </ul>
+                        <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p><a href="#">Ссылка </a>
+                        <h2>H2 Заголовок</h2>
+                        <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                        <h3>H3 Заголовок</h3>
+                        <figure> <img src="./assets/images/test-1.jpg" alt="Тестовая картинка">
+                          <figcaption>Наименование фотографии текст которой может быть очень и очень длинным.</figcaption>
+                        </figure>
+                        <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                        <ol> 
+                          <li>Пункт списка 1</li>
+                          <li>Пункт списка 2</li>
+                          <li>Пункт списка 3</li>
+                          <li>Пункт списка 4</li>
+                          <li>Пункт списка 5</li>
+                        </ol>
+                        <h3>H3 Заголовок</h3>
+                        <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p><a href="#">Ссылка </a>
+                        <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                      </section>
+                </div>
+                <div class="content__side-bar">
+                  <div class="content__nav"> 
+                    <div class="content__nav-wrapper">
+                      <p class="content__nav-title">Смотрите также:</p>
+                      <ul class="content__nav-list"> 
+                        <li class="content__nav-item"><!--Текущий пункт без атрибута 'href', это нужно для стилей.--><a class="content__nav-link">Стандартные работы</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Грузчики на склад / производство</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Такелажные работы</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Квартирный переезд</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Офисный переезд</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Грузчики на мероприятия (выставки / концерты)</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Деликатные грузчики (стекло / хрупкие конструкции)</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Услуги разнорабочих</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Вывоз строительного мусора</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Стройматериалы</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Автотранспорт</a></li>
+                        <li class="content__nav-item"><a class="content__nav-link" href="#">Упаковка</a></li>
+                      </ul>
+                    </div>
+                    <button class="content__nav-toggle" type="button">Смотрите также</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+      <section class="how">
+        <div class="container">
+          <div class="how__header">
+            <button class="how__title-button how__title-button--active" type="button"><span class="how__title-text how__title-text--desktop">Физическим лицам</span><span class="how__title-text how__title-text--mobile">Физ. лицам</span></button>
+            <button class="how__title-button" type="button"><span class="how__title-text how__title-text--desktop">Юридическим лицам</span><span class="how__title-text how__title-text--mobile">Юр. лицам</span></button>
+          </div>
+        </div>
+        <div class="how__wrapper how__wrapper--active">
+              <div class="discount">
+                <div class="discount__wrapper">
+                  <button class="discount__button" type="button">
+                    <svg width="40" height="42" viewBox="0 0 40 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <use href="#icon-discount"></use>
+                    </svg>
+                  </button>
+                  <div class="discount__content">
+                    <p class="discount__title">После заказа дарим скидку</p>
+                    <div class="discount__ticket"><img src="./assets/images/ticket-1.png" width="317" height="149" alt="После заказа дарим скидку."></div>
+                  </div>
+                </div>
+              </div>
+          <div class="container">
+            <div class="how__content">
+              <p class="how__post-title">Как мы работаем:</p>
+              <div class="swiper-container how__slider">
+                <ul class="swiper-wrapper how__list">
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Оставляете заявку -1</p><a class="how__phone" href="tel:+74957641634">+7 (495) 764-16-34 </a>
+                    <p class="how__text">Написать в мессенджер:</p>
+                    <ul class="how__social-list">
+                      <li class="how__social-item"><a class="how__social-link how__social-link--max" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-max"></use>
+                          </svg></a></li>
+                      <li class="how__social-item"><a class="how__social-link how__social-link--whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-whatsapp"></use>
+                          </svg></a></li>
+                      <li class="how__social-item"><a class="how__social-link how__social-link--telegram" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-telegram"></use>
+                          </svg></a></li>
+                      <li class="how__social-item"><a class="how__social-link how__social-link--viber" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-viber"></use>
+                          </svg></a></li>
+                    </ul>
+                  </li>
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Обсуждаем задачи - 1</p>
+                    <p class="how__text">Созваниваемся, обсуждаем работы, стоимость и сроки.</p><a class="how__link" href="#">Какая-то ссылка</a>
+                  </li>
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Выполняем работу - 1</p>
+                    <p class="how__text">В оговоренные сроки и без опозданий.</p>
+                    <p class="how__description">Менеджер всегда на связи и сопровождает вас на протяжении всего заказа.</p>
+                  </li>
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Оплачиваете по факту - 1</p>
+                    <p class="how__text">Наличными, банковской картой или переводом, безналичным расчетом.</p>
+                  </li>
+                </ul>
+              </div><a class="how__button button" href="#form">Онлайн заявка</a>
+            </div>
+          </div>
+        </div>
+        <div class="how__wrapper">
+          <div class="container">
+            <div class="how__content">
+              <p class="how__post-title">Как мы работаем:</p>
+              <div class="swiper-container how__slider">
+                <ul class="swiper-wrapper how__list">
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Оставляете заявку - 2</p><a class="how__phone" href="tel:+74957641634">+7 (495) 764-16-34 </a>
+                    <p class="how__text">Написать в мессенджер:</p>
+                    <ul class="how__social-list">
+                      <li class="how__social-item"><a class="how__social-link how__social-link--max" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-max"></use>
+                          </svg></a></li>
+                      <li class="how__social-item"><a class="how__social-link how__social-link--whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-whatsapp"></use>
+                          </svg></a></li>
+                      <li class="how__social-item"><a class="how__social-link how__social-link--telegram" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-telegram"></use>
+                          </svg></a></li>
+                      <li class="how__social-item"><a class="how__social-link how__social-link--viber" href="#" target="_blank" rel="noopener noreferrer">
+                          <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                            <use href="#icon-viber"></use>
+                          </svg></a></li>
+                    </ul>
+                  </li>
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Обсуждаем задачи - 2</p>
+                    <p class="how__text">Созваниваемся, обсуждаем работы, стоимость и сроки.</p>
+                  </li>
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Выполняем работу - 2</p>
+                    <p class="how__text">В оговоренные сроки и без опозданий.</p>
+                    <p class="how__description">Менеджер всегда на связи и сопровождает вас на протяжении всего заказа.</p>
+                  </li>
+                  <li class="swiper-slide how__item">
+                    <p class="how__item-title">Оплачиваете по факту -2</p>
+                    <p class="how__text">Наличными, банковской картой или переводом, безналичным расчетом.</p><a class="how__link" href="#">Какая-то ссылка</a>
+                  </li>
+                </ul>
+              </div><a class="how__button button" href="#form">Онлайн заявка</a>
+            </div>
+            <div class="how__footer">
+              <p class="how__post-title">Каждому клиенту:</p>
+              <div class="how__footer-inner">
+                    <div class="how-card">
+                      <div class="how-card__banner"><img src="./assets/images/how-card-1.svg" alt="Банер особенностей для юр.лиц."></div>
+                      <div class="how-card__content">
+                        <p class="how-card__name">Индивидуальный менеджер</p>
+                        <p class="how-card__description">сопровождает вас на всем протяжении работы с нашей компанией.</p>
+                      </div>
+                    </div>
+                    <div class="how-card">
+                      <div class="how-card__banner"><img src="./assets/images/how-card-2.svg" alt="Банер особенностей для юр.лиц."></div>
+                      <div class="how-card__content">
+                        <p class="how-card__name">Индивидуальная система скидок</p>
+                        <p class="how-card__description">система скидок и бонусов обсуждается с каждым клиентом индивидуально.</p>
+                      </div>
+                    </div>
+                <button class="how__button button js-offer" type="button">Получить коммерческое предложение</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+          <section class="content content--column">
+            <div class="container">
+              <h2 class="content__title">Вопросы и ответы</h2>
+              <div class="content__wrapper">
+                <div class="content__main">
+                      <section class="questions">
+                            <div class="accordion">
+                              <p class="accordion__title">Сколько стоит доставка по Москве?</p>
+                              <div class="accordion__inner">
+                                    <section class="article">
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной <a href="#">команды профессионалов</a>. </p>
+                                      <ol> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ol>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p><a href="#">Ссылка </a>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <figure> <img src="./assets/images/test-1.jpg" alt="Тестовая картинка">
+                                        <figcaption>Наименование фотографии текст которой может быть очень и очень длинным.</figcaption>
+                                      </figure>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <ul> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ul>
+                                    </section>
+                              </div>
+                            </div>
+                            <div class="accordion">
+                              <p class="accordion__title">Я хотел приобрести фанеру, но мне нужно нарезать ее на части. Могу ли я рассчитывать на то что вы нарежете, по размерам и доставите по адресу данный товар?</p>
+                              <div class="accordion__inner">
+                                    <section class="article">
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной <a href="#">команды профессионалов</a>. </p>
+                                      <ol> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ol>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p><a href="#">Ссылка </a>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <figure> <img src="./assets/images/test-1.jpg" alt="Тестовая картинка">
+                                        <figcaption>Наименование фотографии текст которой может быть очень и очень длинным.</figcaption>
+                                      </figure>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <ul> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ul>
+                                    </section>
+                              </div>
+                            </div>
+                            <div class="accordion">
+                              <p class="accordion__title">Сколько стоит доставка по Москве?</p>
+                              <div class="accordion__inner">
+                                    <section class="article">
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной <a href="#">команды профессионалов</a>. </p>
+                                      <ol> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ol>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p><a href="#">Ссылка </a>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <figure> <img src="./assets/images/test-1.jpg" alt="Тестовая картинка">
+                                        <figcaption>Наименование фотографии текст которой может быть очень и очень длинным.</figcaption>
+                                      </figure>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <ul> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ul>
+                                    </section>
+                              </div>
+                            </div>
+                            <div class="accordion">
+                              <p class="accordion__title">Сколько стоит доставка по Москве?</p>
+                              <div class="accordion__inner">
+                                    <section class="article">
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной <a href="#">команды профессионалов</a>. </p>
+                                      <ol> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ol>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p><a href="#">Ссылка </a>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <figure> <img src="./assets/images/test-1.jpg" alt="Тестовая картинка">
+                                        <figcaption>Наименование фотографии текст которой может быть очень и очень длинным.</figcaption>
+                                      </figure>
+                                      <p>Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов. </p>
+                                      <ul> 
+                                        <li>Пункт списка 1</li>
+                                        <li>Пункт списка 2</li>
+                                        <li>Пункт списка 3</li>
+                                        <li>Пункт списка 4</li>
+                                        <li>Пункт списка 5</li>
+                                      </ul>
+                                    </section>
+                              </div>
+                            </div>
+                      </section>
+                </div>
+                <div class="content__side-bar">
+                </div>
+              </div>
+            </div>
+          </section>
+      <section class="orders">
+        <div class="container">
+          <div class="orders__wrapper">
+            <h2 class="orders__title">Примеры заказов</h2>
+            <p class="orders__post-title">Для вашего удобства мы показали примеры рассчетов по ранее выполненным заказам.</p>
+            <div class="swiper-container orders__slider">
+              <ul class="swiper-wrapper orders__list"> 
+                <li class="swiper-slide orders__item">
+                      <div class="order-card"><span class="order-card__title">Переезд компании в новый офис</span>
+                        <p class="order-card__description">Необходимо перевезти 4 тонны офисной техники и мебели.</p>
+                        <ul class="order-card__list">
+                          <li class="order-card__item">4 грузчика 6 часов работы</li>
+                          <li class="order-card__item">1 газель на 4 часа</li>
+                          <li class="order-card__item">Упаковочный материал</li>
+                        </ul>
+                        <p class="order-card__price">Итого:<span class="order-card__price-value">5 600 ₽</span></p>
+                      </div>
+                </li>
+                <li class="swiper-slide orders__item">
+                      <div class="order-card"><span class="order-card__title">Заверстать сайт для компании «Грузим всё»</span>
+                        <p class="order-card__description">Необходимо заверстать 13 страниц + адаптив.</p>
+                        <ul class="order-card__list">
+                          <li class="order-card__item">1 верстак 60 часов работы</li>
+                          <li class="order-card__item">1 программист на 4 часа в день</li>
+                          <li class="order-card__item">Компьютер</li>
+                          <li class="order-card__item">Удобное кресло</li>
+                          <li class="order-card__item">Чай, кофе и печеньки</li>
+                        </ul>
+                        <p class="order-card__price">Итого:<span class="order-card__price-value">255 600 ₽</span></p>
+                      </div>
+                </li>
+                <li class="swiper-slide orders__item">
+                      <div class="order-card"><span class="order-card__title">Грузчики на мероприятия (выставки / концерты)</span>
+                        <p class="order-card__description">Необходимо перевезти 4 тонны офисной техники и мебели.</p>
+                        <ul class="order-card__list">
+                          <li class="order-card__item">4 грузчика 6 часов работы</li>
+                          <li class="order-card__item">1 газель на 4 часа</li>
+                          <li class="order-card__item">Упаковочный материал</li>
+                        </ul>
+                        <p class="order-card__price">Итого:<span class="order-card__price-value">15 990 ₽</span></p>
+                      </div>
+                </li>
+                <li class="swiper-slide orders__item">
+                      <div class="order-card"><span class="order-card__title">Деликатные грузчики (стекло / хрупкие конструкции)</span>
+                        <p class="order-card__description">Необходимо перевезти 4 тонны офисной техники и мебели.</p>
+                        <ul class="order-card__list">
+                          <li class="order-card__item">4 грузчика 6 часов работы</li>
+                          <li class="order-card__item">1 газель на 4 часа</li>
+                          <li class="order-card__item">Упаковочный материал</li>
+                        </ul>
+                        <p class="order-card__price">Итого:<span class="order-card__price-value">5 600 ₽</span></p>
+                      </div>
+                </li>
+                <li class="swiper-slide orders__item">
+                      <div class="order-card"><span class="order-card__title">Переезд компании в новый офис</span>
+                        <p class="order-card__description">Необходимо перевезти 4 тонны офисной техники и мебели.</p>
+                        <ul class="order-card__list">
+                          <li class="order-card__item">4 грузчика 6 часов работы</li>
+                          <li class="order-card__item">1 газель на 4 часа</li>
+                          <li class="order-card__item">Упаковочный материал</li>
+                        </ul>
+                        <p class="order-card__price">Итого:<span class="order-card__price-value">5 600 ₽</span></p>
+                      </div>
+                </li>
+                <li class="swiper-slide orders__item">
+                      <div class="order-card"><span class="order-card__title">Переезд компании в новый офис</span>
+                        <p class="order-card__description">Необходимо перевезти 4 тонны офисной техники и мебели.</p>
+                        <ul class="order-card__list">
+                          <li class="order-card__item">4 грузчика 6 часов работы</li>
+                          <li class="order-card__item">1 газель на 4 часа</li>
+                          <li class="order-card__item">Упаковочный материал</li>
+                        </ul>
+                        <p class="order-card__price">Итого:<span class="order-card__price-value">5 600 ₽</span></p>
+                      </div>
+                </li>
+              </ul>
+            </div>
+            <div class="orders__slider-control">
+              <div class="swiper-button-prev orders__arrow orders__arrow--prev">
+                <svg width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg">
+                  <use href="#icon-arrow__left"></use>
+                </svg>
+              </div>
+              <div class="orders__pagination"></div>
+              <div class="swiper-button-next orders__arrow orders__arrow--next">
+                <svg width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg">
+                  <use href="#icon-arrow__right"></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="reviews">
+        <div class="container">
+          <div class="reviews__wrapper"> 
+            <h2 class="reviews__title">Отзывы довольных клиентов</h2>
+            <p class="reviews__post-title">Часть отзывов от более чем 150 клиентов, с которыми за 10 лет нашей работы у нас сложились доверительные отношения. </p>
+            <div class="swiper-container reviews__slider">
+              <ul class="swiper-wrapper reviews__list"> 
+                <li class="swiper-slide reviews__item">
+                      <div class="document-card">
+                        <div class="document-card__banner">
+                          <div class="document-card__inner"><!-- тут ссылка для картинки в режиме просмотра --><a class="document-card__link" data-fslightbox="documents" href="./assets/images/document-1.jpg" tabindex="-1"><!-- тут картинка для превью на странице 190x130 или 130х190 --><img class="document-card__img" src="./assets/images/document-1.jpg" alt="Документ"></a></div>
+                        </div>
+                        <div class="document-card__who"> <img class="document-card__logo" src="./assets/images/test-2.jpg" alt="Логотип"></div>
+                      </div>
+                </li>
+                <li class="swiper-slide reviews__item">
+                      <div class="document-card">
+                        <div class="document-card__banner">
+                          <div class="document-card__inner"><!-- тут ссылка для картинки в режиме просмотра --><a class="document-card__link" data-fslightbox="documents" href="./assets/images/document-2.jpg" tabindex="-1"><!-- тут картинка для превью на странице 190x130 или 130х190 --><img class="document-card__img" src="./assets/images/document-2.jpg" alt="Документ"></a></div>
+                        </div>
+                        <div class="document-card__who"> <img class="document-card__logo" src="./assets/images/document-logo-2.png" alt="Логотип"></div>
+                      </div>
+                </li>
+                <li class="swiper-slide reviews__item">
+                      <div class="document-card">
+                        <div class="document-card__banner">
+                          <div class="document-card__inner"><!-- тут ссылка для картинки в режиме просмотра --><a class="document-card__link" data-fslightbox="documents" href="./assets/images/test-1.jpg" tabindex="-1"><!-- тут картинка для превью на странице 190x130 или 130х190 --><img class="document-card__img" src="./assets/images/test-1.jpg" alt="Документ"></a></div>
+                        </div>
+                        <div class="document-card__who"> <img class="document-card__logo" src="./assets/images/document-logo-1.png" alt="Логотип"></div>
+                      </div>
+                </li>
+                <li class="swiper-slide reviews__item">
+                      <div class="document-card">
+                        <div class="document-card__banner">
+                          <div class="document-card__inner"><!-- тут ссылка для картинки в режиме просмотра --><a class="document-card__link" data-fslightbox="documents" href="./assets/images/test-2.jpg" tabindex="-1"><!-- тут картинка для превью на странице 190x130 или 130х190 --><img class="document-card__img" src="./assets/images/test-2.jpg" alt="Документ"></a></div>
+                        </div>
+                        <div class="document-card__who"> <img class="document-card__logo" src="./assets/images/document-logo-2.png" alt="Логотип"></div>
+                      </div>
+                </li>
+                <li class="swiper-slide reviews__item">
+                      <div class="document-card">
+                        <div class="document-card__banner">
+                          <div class="document-card__inner"><!-- тут ссылка для картинки в режиме просмотра --><a class="document-card__link" data-fslightbox="documents" href="./assets/images/test-3.jpg" tabindex="-1"><!-- тут картинка для превью на странице 190x130 или 130х190 --><img class="document-card__img" src="./assets/images/test-3.jpg" alt="Документ"></a></div>
+                        </div>
+                        <div class="document-card__who"> <img class="document-card__logo" src="./assets/images/document-logo-1.png" alt="Логотип"></div>
+                      </div>
+                </li>
+                <li class="swiper-slide reviews__item">
+                      <div class="document-card">
+                        <div class="document-card__banner">
+                          <div class="document-card__inner"><!-- тут ссылка для картинки в режиме просмотра --><a class="document-card__link" data-fslightbox="documents" href="./assets/images/test-4.jpg" tabindex="-1"><!-- тут картинка для превью на странице 190x130 или 130х190 --><img class="document-card__img" src="./assets/images/test-4.jpg" alt="Документ"></a></div>
+                        </div>
+                        <div class="document-card__who"> <img class="document-card__logo" src="./assets/images/document-logo-1.png" alt="Логотип"></div>
+                      </div>
+                </li>
+              </ul>
+            </div>
+            <div class="reviews__slider-control">
+              <div class="swiper-button-prev reviews__arrow reviews__arrow--prev">
+                <svg width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg">
+                  <use href="#icon-arrow__left"></use>
+                </svg>
+              </div>
+              <div class="reviews__pagination"></div>
+              <div class="swiper-button-next reviews__arrow reviews__arrow--next">
+                <svg width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg">
+                  <use href="#icon-arrow__right"></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+          <section class="content content--form" id="form">
+            <div class="container">
+              <div class="content__wrapper">
+                    <div class="recall recall--order">
+                      <div class="recall__banner"><img src="./assets/images/recall-1.jpg" alt="Банер заявки."></div>
+                      <div class="recall__content">
+                        <div class="recall__header">
+                          <h2 class="recall__title">Заказать</h2>
+                          <p class="recall__post-title">Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.</p>
+                        </div>
+                        <form class="recall__form" id="order-1"><!--В input поставить уникальные id на усмотрения кодера.-->
+                          <div class="recall__field">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__description recall__label" for="tel">Мобильный телефон</label>
+                            <input class="validator__phone recall__input recall__input--phone" type="tel" id="tel" inputmode="tel" autocomplete="off">
+                          </div>
+                          <div class="recall__field">
+                            <div class="recall__terms">
+                              <p class="recall__legal">Нажимая кнопку “Заказать”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.</p>
+                              <button class="recall__submit button" type="submit">Заказать</button>
+                            </div>
+                          </div>
+                        </form>
+                        <div class="recall__footer">
+                          <p class="recall__text">Или звоните <a href="tel:+74957641634">+7 (495) 764-16-34</a></p>
+                          <ul class="recall__social-list">
+                            <li class="recall__social-item"><a class="recall__social-link social-link social-link--whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                                <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                                  <use href="#icon-whatsapp"></use>
+                                </svg></a></li>
+                            <li class="recall__social-item"><a class="recall__social-link social-link social-link--telegram" href="#" target="_blank" rel="noopener noreferrer">
+                                <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                                  <use href="#icon-telegram"></use>
+                                </svg></a></li>
+                            <li class="recall__social-item"><a class="recall__social-link social-link social-link--viber" href="#" target="_blank" rel="noopener noreferrer">
+                                <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                                  <use href="#icon-viber"></use>
+                                </svg></a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+              </div>
+            </div>
+          </section>
+    </main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__wrapper">
+      <div class="footer__block"><a class="footer__logo" href="#"><img src="./assets/images/logo-footer.svg" width="196" height="61" alt="Логотип «Грузим всё»"></a>
+        <ul class="footer__contacts"> 
+          <li class="footer__contact"><a class="footer__link" href="tel:+74957641634">+7 (495) 764-16-34</a></li>
+          <li class="footer__contact"><a class="footer__link" href="mailto:info@gruzim-vse.com">info@gruzim-vse.com</a></li>
+          <li class="footer__contact"><a class="footer__link" href="#" target="_blank" rel=" noopener noreferrer">
+              <address>Москва, ул. Авиаторов, д. 30 офис 405 </address></a></li>
+        </ul>
+      </div>
+      <div class="footer__block">
+        <ul class="footer__list">
+          <li class="footer__item">
+            <button class="footer__link js-director" type="button">Написать директору</button>
+          </li>
+          <li class="footer__item"><a class="footer__link" href="#" download>Скачать пример документов</a><span class="footer__link-description">(Договор, акт, рабочий лист.) </span></li>
+        </ul>
+        <ul class="footer__list footer__list--nav">
+          <li class="footer__item"><a class="footer__link" href="#">Услуги </a></li>
+          <li class="footer__item"><a class="footer__link" href="#">О компании</a></li>
+          <li class="footer__item"><a class="footer__link" href="#">Упаковка</a></li>
+          <li class="footer__item"><a class="footer__link" href="#">Транспорт</a></li>
+          <li class="footer__item"><a class="footer__link" href="#">Как мы работаем</a></li>
+          <li class="footer__item"><a class="footer__link" href="#">Контакты</a></li>
+          <li class="footer__item"><a class="footer__link" href="#">Вакансии</a></li>
+        </ul>
+        <ul class="footer__list">
+          <li class="footer__item"><a class="footer__link" href="#" target="_blank" rel=" noopener noreferrer">Пользовательское соглашение</a></li>
+          <li class="footer__item"><a class="footer__link" href="#" target="_blank" rel=" noopener noreferrer">Политика конфиденциальности</a></li>
+          <li class="footer__item"><a class="footer__link" href="#" target="_blank" rel=" noopener noreferrer">Договор оферты</a></li>
+          <li class="footer__item">
+            <ul class="footer__social-list">
+              <li class="footer__social-item"><a class="footer__social-link" href="https://www.max.ru" aria-label="MAX" target="_blank" rel=" noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-max"></use>
+                  </svg></a></li>
+              <li class="footer__social-item"><a class="footer__social-link" href="https://www.facebook.com" aria-label="Фейсбук" target="_blank" rel=" noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-facebook"></use>
+                  </svg></a></li>
+              <li class="footer__social-item"><a class="footer__social-link" href="https://vk.com/" aria-label="ВКонтакте" target="_blank" rel=" noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-vk"></use>
+                  </svg></a></li>
+              <li class="footer__social-item"><a class="footer__social-link" href="https://www.instagram.com/" aria-label="Инстаграм" target="_blank" rel=" noopener noreferrer">
+                  <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-instagram"></use>
+                  </svg></a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__block footer__block--post">
+        <p>©2011-2021 Компания «Грузим ВСЁ»</p><a class="footer__5corners" href="https://5corners.ru/" target="_blank" rel=" noopener noreferrer">
+          <p>Загрузили сайт</p>
+          <svg width="78" height="20" viewBox="0 0 78 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <use href="#icon-5corners"></use>
+          </svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="widget">
+  <div class="widget__overlay"></div>
+  <div class="widget__nav">
+    <div class="widget__header"><svg width="94" height="24" viewBox="0 0 94 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9.61319 19.8723L9.64611 19.939L10.9301 24L19.7202 16.6435L19.7532 16.6103H24L19.7861 5.85853L21.1029 1.79751L9.68024 2.52974L12.4776 4.59282L19.6546 5.85773L19.7533 5.89102H19.7863L18.6998 9.18643L19.6217 15.6109L19.7533 16.6095H19.7204H17.5476L16.2965 16.5762L9.64634 19.9049V19.8383L8.59283 16.5762L3.42411 11.2169L3.55579 11.1171L6.22246 9.15316L8.82329 4.16009L9.67926 2.56231V2.5298L9.67904 2.52982L6.25515 0L3.42387 11.1845L0 13.7143L9.61319 19.8723Z" fill="#ffffff"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M33.1406 15.5363V13.8138C33.8794 14.3107 34.6181 14.5425 35.3567 14.5425C36.129 14.5425 36.7334 14.3438 37.1699 13.9794C37.64 13.615 37.8751 13.085 37.8751 12.4556C37.8751 11.8262 37.64 11.3624 37.1699 10.998C36.6998 10.6336 36.0283 10.468 35.1552 10.468C34.853 10.468 34.2823 10.5011 33.4764 10.5674V4.80341H39.2181V6.32723H35.0881V9.0767C35.4239 9.04359 35.7261 9.04359 36.0283 9.04359C37.2035 9.04359 38.11 9.34172 38.7816 9.93799C39.4196 10.5343 39.7554 11.3624 39.7554 12.3893C39.7554 13.4825 39.386 14.3438 38.6473 15.0063C37.9087 15.6688 36.9013 16.0001 35.5917 16.0001C34.5173 16.0001 33.7115 15.8345 33.1742 15.5363H33.1406ZM54.563 4.80341L51.1045 12.4225C50.4666 13.8138 49.8286 14.7413 49.2578 15.2382C48.6534 15.7351 48.0154 16.0001 47.3103 16.0001C46.7395 16.0001 46.2694 15.9338 45.9 15.7682V14.0125C46.3366 14.2775 46.7731 14.41 47.2096 14.41C47.579 14.41 47.9146 14.2775 48.2168 14.0125C48.519 13.7475 48.8548 13.2506 49.2242 12.555L45.4971 4.83654H47.6125L49.8958 10.0374C49.9293 10.1367 50.0301 10.4018 50.1644 10.8324C50.1644 10.7662 50.2651 10.5011 50.4666 10.0374L52.6491 4.83654H54.5965L54.563 4.80341ZM62.0508 6.4266H57.7192V15.8345H55.8725V4.83654H62.0508V6.4266ZM71.3517 15.8345V4.83654H65.2742C64.9384 7.45352 64.6026 9.54048 64.334 11.0643C64.0318 12.5881 63.7631 13.5488 63.4946 13.9131C63.226 14.2775 62.9238 14.4432 62.6216 14.4432C62.3194 14.4432 62.0508 14.3769 61.7821 14.2444V15.8013C62.1179 15.9338 62.5209 15.967 62.9574 15.967C63.4946 15.967 63.9646 15.8345 64.334 15.5695C64.7034 15.3045 65.0056 14.9401 65.2406 14.41C65.4757 13.88 65.6771 13.085 65.9122 11.9918C66.1136 10.8987 66.4159 9.01046 66.8188 6.36035H69.5386V15.7682H71.3853L71.3517 15.8345ZM78.7387 15.967C77.127 15.967 75.8511 15.4701 74.8773 14.41C73.9035 13.3831 73.4334 12.0581 73.4334 10.4018C73.4334 8.64606 73.9371 7.22163 74.9109 6.16159C75.8847 5.10155 77.2277 4.57153 78.9066 4.57153C80.4847 4.57153 81.7271 5.06842 82.7009 6.09534C83.641 7.12225 84.1447 8.4473 84.1447 10.1036C84.1447 11.8925 83.641 13.3169 82.6673 14.3438C81.6935 15.3707 80.384 15.967 78.7387 15.967ZM78.8395 6.16159C77.8321 6.16159 76.9927 6.52598 76.3548 7.28789C75.7168 8.04979 75.381 9.04359 75.381 10.2693C75.381 11.4949 75.6832 12.4887 76.3212 13.2175C76.9255 13.9794 77.765 14.3438 78.7723 14.3438C79.8467 14.3438 80.6862 13.9794 81.2906 13.2838C81.895 12.5881 82.2308 11.5943 82.2308 10.3024C82.2308 8.97732 81.9286 7.98354 81.3242 7.25476C80.7198 6.52598 79.9139 6.19472 78.8395 6.19472V6.16159ZM86.193 15.7682V4.77028H89.7185C90.793 4.77028 91.6325 5.00217 92.2704 5.46593C92.9083 5.92971 93.2105 6.52598 93.2105 7.28789C93.2105 7.91728 93.0426 8.4473 92.6733 8.91107C92.304 9.37485 91.8339 9.70611 91.1959 9.90487V9.93799C91.9682 10.0374 92.5727 10.3024 93.0426 10.7662C93.5127 11.2299 93.7142 11.8593 93.7142 12.6212C93.7142 13.5488 93.3448 14.3107 92.6062 14.9069C91.8675 15.5032 90.8937 15.7682 89.7521 15.7682H86.193ZM88.0397 6.22785V9.34172H89.2485C89.8864 9.34172 90.39 9.17609 90.7594 8.87794C91.1288 8.57981 91.2967 8.14917 91.2967 7.61915C91.2967 6.69161 90.6587 6.19472 89.3828 6.19472H88.0397V6.22785ZM88.0397 10.7993V14.2775H89.6177C90.2893 14.2775 90.8266 14.1119 91.2295 13.8138C91.5989 13.5156 91.8004 13.0519 91.8004 12.5218C91.8004 11.3956 90.9945 10.7993 89.4164 10.7993H88.0732H88.0397Z" fill="#ffffff"/>
+</svg>
+      <h2 class="widget__title">, gruzim-vsё</h2>
+    </div>
+    <button class="widget__close"></button>
+    <div class="widget__body">
+      <ul>
+        <li><a href="./main.html" tabindex="-1">Главная</a></li>
+        <li><a href="./services.html" tabindex="-1">Услуги</a></li>
+        <li><a href="./transport.html" tabindex="-1">Грузовой транспорт</a></li>
+        <li><a href="./about-us.html" tabindex="-1">О компании</a></li>
+        <li><a href="./how.html" tabindex="-1">Как мы работаем</a></li>
+        <li><a href="./vacancy.html" tabindex="-1">Вакансии</a></li>
+        <li><a href="./contacts.html" tabindex="-1">Контакты</a></li>
+        <li><a href="./service.html" tabindex="-1">Стандартные работы</a></li>
+        <li><a href="./package.html" tabindex="-1">Оформить заказ</a></li>
+        <li><a href="./404.html" tabindex="-1">Ошибка 404</a></li>
+        <li><a href="./politics.html" tabindex="-1">Политика конфиденциальности</a></li>
+        <li><a href="./under-revision.html" tabindex="-1">Страница на доработке</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<button class="up"><span class="visually-hidden">Наверх</span><img src="./assets/images/up-arrow.svg" alt="up-arrow"></button>
+<section class="alert-wrapper"></section>
+    <template id="modal--order">
+          <section class="popUp modal modal--order">
+            <div class="popUp__overlay modal__overlay"></div>
+            <section class="popUp__container modal__container">
+              <div class="popUp__wrapper modal__wrapper">
+                <button class="popUp__close modal__close">
+                  <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-close"></use>
+                  </svg>
+                </button>
+                    <div class="recall recall--order">
+                      <div class="recall__banner"><img src="./assets/images/recall-1.jpg" alt="Банер заявки."></div>
+                      <div class="recall__content">
+                        <div class="recall__header">
+                          <h2 class="recall__title">Заказать</h2>
+                          <p class="recall__post-title">Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.</p>
+                        </div>
+                        <form class="recall__form" id="order-2"><!--В input поставить уникальные id на усмотрения кодера.-->
+                          <div class="recall__field">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__description recall__label" for="tel">Мобильный телефон</label>
+                            <input class="validator__phone recall__input recall__input--phone" type="tel" id="tel" inputmode="tel" autocomplete="off">
+                          </div>
+                          <div class="recall__field">
+                            <div class="recall__terms">
+                              <p class="recall__legal">Нажимая кнопку “Заказать”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.</p>
+                              <button class="recall__submit button" type="submit">Заказать</button>
+                            </div>
+                          </div>
+                        </form>
+                        <div class="recall__footer">
+                          <p class="recall__text">Или звоните <a href="tel:+74957641634">+7 (495) 764-16-34</a></p>
+                          <ul class="recall__social-list">
+                            <li class="recall__social-item"><a class="recall__social-link social-link social-link--whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                                <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                                  <use href="#icon-whatsapp"></use>
+                                </svg></a></li>
+                            <li class="recall__social-item"><a class="recall__social-link social-link social-link--telegram" href="#" target="_blank" rel="noopener noreferrer">
+                                <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                                  <use href="#icon-telegram"></use>
+                                </svg></a></li>
+                            <li class="recall__social-item"><a class="recall__social-link social-link social-link--viber" href="#" target="_blank" rel="noopener noreferrer">
+                                <svg width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg">
+                                  <use href="#icon-viber"></use>
+                                </svg></a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+              </div>
+            </section>
+          </section>
+    </template>
+    <template id="modal--offer">
+          <section class="popUp modal modal--offer">
+            <div class="popUp__overlay modal__overlay"></div>
+            <section class="popUp__container modal__container">
+              <div class="popUp__wrapper modal__wrapper">
+                <button class="popUp__close modal__close">
+                  <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-close"></use>
+                  </svg>
+                </button>
+                    <div class="recall recall--offer">
+                      <div class="recall__banner"><img src="./assets/images/recall-1.jpg" alt="Банер заявки."></div>
+                      <div class="recall__content">
+                        <div class="recall__header">
+                          <h2 class="recall__title">Коммерческое предложение</h2>
+                          <p class="recall__post-title">Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.</p>
+                        </div>
+                        <form class="recall__form" id="offer-2"><!--В input поставить уникальные id на усмотрения кодера.-->
+                          <div class="recall__field">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__text validator__description recall__label" for="name">Название компании*</label>
+                            <input class="validator__textarea recall__input" type="text" id="name" autocomplete="off">
+                          </div>
+                          <div class="recall__field">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__description recall__label" for="email">Электронная почта*</label>
+                            <input class="validator__mail recall__input" type="email" id="email" autocomplete="off">
+                          </div>
+                          <div class="recall__field recall__field--wide">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__description recall__label" for="text">Опишите ваши задачи</label>
+                            <textarea class="recall__textarea" id="text" autocomplete="off"></textarea>
+                          </div>
+                          <div class="recall__field">
+                            <div class="recall__terms">
+                              <p class="recall__legal">Нажимая кнопку “Получить предложение”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.</p>
+                              <button class="recall__submit button" type="submit">Получить предложение</button>
+                            </div>
+                          </div>
+                        </form>
+                        <div class="recall__footer"><span class="recall__must">*обязательное поле</span></div>
+                      </div>
+                    </div>
+              </div>
+            </section>
+          </section>
+    </template>
+    <template id="modal--director">
+          <section class="popUp modal modal--director">
+            <div class="popUp__overlay modal__overlay"></div>
+            <section class="popUp__container modal__container">
+              <div class="popUp__wrapper modal__wrapper">
+                <button class="popUp__close modal__close">
+                  <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <use href="#icon-close"></use>
+                  </svg>
+                </button>
+                    <div class="recall recall--offer">
+                      <div class="recall__banner"><img src="./assets/images/recall-1.jpg" alt="Банер заявки."></div>
+                      <div class="recall__content">
+                        <div class="recall__header">
+                          <h2 class="recall__title">Написать директору</h2>
+                          <p class="recall__post-title">Директор обрабатывает все сообщения <br>и&nbsp;обязательно вам ответит!</p>
+                        </div>
+                        <form class="recall__form" id="director-2"><!--В input поставить уникальные id на усмотрения кодера.-->
+                          <div class="recall__field">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__description recall__label" for="email">Электронная почта*</label>
+                            <input class="validator__mail recall__input" type="email" id="email" autocomplete="off">
+                          </div>
+                          <div class="recall__field recall__field--wide">
+                            <div class="validator__error-container"></div>
+                            <label class="validator__description recall__label" for="text">Ваше сообщение*</label>
+                            <textarea class="validator__textarea recall__textarea" id="text" autocomplete="off"></textarea>
+                          </div>
+                          <div class="recall__field">
+                            <div class="recall__terms">
+                              <p class="recall__legal">Нажимая кнопку “Отправить сообщение”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.</p>
+                              <button class="recall__submit button" type="submit">Отправить сообщение</button>
+                            </div>
+                          </div>
+                        </form>
+                        <div class="recall__footer"><span class="recall__must">*обязательное поле</span></div>
+                      </div>
+                    </div>
+              </div>
+            </section>
+          </section>
+    </template>
+    <template id="alert--offer">
+          <section class="alert alert--offer alert--beige">
+            <div class="alert__container">
+              <p class="alert__title">Заявка отправлена! </p>
+              <p class="alert__text">Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует о&nbsp;дальнейших шагах.</p>
+            </div>
+            <button class="alert__close" type="button" arial-label="Закрыть всплывающее окно"></button>
+          </section>
+    </template>
+    <template id="alert--resume">
+          <section class="alert alert--resume alert--beige">
+            <div class="alert__container">
+              <p class="alert__title">Резюме отправлено! </p>
+              <p class="alert__text">Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.</p>
+            </div>
+            <button class="alert__close" type="button" arial-label="Закрыть всплывающее окно"></button>
+          </section>
+    </template>
+    <template id="cookie">
+<section class="popUp cookie">
+  <div class="popUp__overlay cookie__overlay"></div>
+  <div class="popUp__wrapper cookie__wrapper">
+    <div class="cookie__main">
+      <p class="cookie__text">Мы используем как собственные файлы cookie, так и файлы cookie третьих сторон с целью анализа, а также для показа рекламы с учетом ваших предпочтений, в соответствии с вашими привычками просмотра сайтов и вашего профиля.</p>
+      <p class="cookie__text">Чтобы получить более подробную информацию, посмотрите нашу <a class="cookie__link" href="#" target="blank">политику использования файлов cookie.</a></p>
+    </div>
+    <button class="popUp__close cookie__button" type="button" aria-label="Закрыть"></button>
+  </div>
+</section>
+    </template>
+  <script src="js/vendors.js"></script><script src="js/bundle.js"></script><script src="js/common.js"></script></body>
+</html>

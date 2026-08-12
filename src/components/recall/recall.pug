@@ -1,0 +1,256 @@
+mixin recall(props)
+  if props.talk
+    div.recall.recall--talk
+      div.recall__header
+        h2.recall__title=props.title
+        p.recall__post-title Менеджер свяжется с&nbsp;вами в&nbsp;течении&nbsp;{N} минут.
+        span.recall__must *обязательные поля
+
+      form(id=props.id).recall__form
+        <!--В input поставить уникальные id на усмотрения кодера.-->
+        div.recall__field
+          div.validator__error-container
+          label(for='name').validator__description.recall__label Имя*
+          input(type='text' id='name' autocomplete='off').validator__text.recall__input
+
+        div.recall__field
+          div.validator__error-container
+          label(for="tel").validator__description.recall__label Мобильный телефон*
+          input(type='tel' id='tel' inputmode='tel' autocomplete='off').validator__phone.recall__input.recall__input--phone
+        div.recall__field
+          div.validator__error-container
+          label(for='email').validator__description.recall__label Электронная почта*
+          input(type='email' id='email' autocomplete='off').validator__mail.recall__input
+
+        div.recall__field.recall__field--wide
+          div.validator__error-container
+          label(for='text').validator__description.recall__label Комментарий
+          textarea(id='text' autocomplete='off').recall__textarea
+
+        div.recall__field.recall__field--wide
+          div.recall__file.validator__file
+            div.validator__file-container.recall__file-container
+              label(for='documents-99').validator__file-label.recall__file-label
+                svg(width="11" height="22" viewBox="0 0 11 22" fill="none" xmlns="http://www.w3.org/2000/svg")
+                  use(href="#icon-attach")
+                span Прикрепить файл
+              p.validator__size-warning.recall__size-warning Не&nbsp;более 3-х файлов в&nbsp;формате jpeg, gif, png, pdf, doc, docx. Размер не&nbsp;более 10&nbsp;MB.
+              input.validator__file-input(type='file' name='documents' id='documents-99' accept='.jpg, .jpeg, .gif, .png, .pdf, .doc, .docx' multiple)
+
+            div.validator__loaded.recall__loaded
+              button(type='button').validator__cleaner.recall__cleaner
+                svg(width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg")
+                  use(href='#icon-trash')
+                span Удалить файлы
+              div.validator__loaded-files
+          
+        div.recall__field.recall__field--wide
+          div.recall__terms
+            p.recall__legal Нажимая кнопку “Отправить”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.
+            button(type='submit').recall__submit.button Отправить
+
+      div.recall__footer
+        ul.recall__social-list
+
+          li.recall__social-item
+            a(href="tel:+74957641634").recall__social-link.social-link.social-link--max
+              svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                use(href="#icon-max")
+              p.recall__social-description +7 (495) 764-16-34
+
+          li.recall__social-item
+            a(href="tel:+74957641634").recall__social-link.social-link.social-link--phone
+              svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                use(href="#icon-phone")
+              p.recall__social-description +7 (495) 764-16-34
+
+          li.recall__social-item
+            a(href="mailto:+74957641634").recall__social-link.social-link.social-link--mail
+              svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                use(href="#icon-mail")
+              p.recall__social-description info@gruzim-vse.com
+
+          li.recall__social-item
+            a(href="#" target='_blank' rel='noopener noreferrer').recall__social-link.social-link.social-link--whatsapp
+              svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                use(href="#icon-whatsapp")
+              p.recall__social-description Написать в WhatsApp
+
+          li.recall__social-item
+            a(href="#" target='_blank' rel='noopener noreferrer').recall__social-link.social-link.social-link--telegram
+              svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                use(href="#icon-telegram")
+              p.recall__social-description Написать в Telegram
+
+          li.recall__social-item
+            a(href="#" target='_blank' rel='noopener noreferrer').recall__social-link.social-link.social-link--viber
+              svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                use(href="#icon-viber")
+              p.recall__social-description Написать в Viber
+
+
+  if props.order
+    div.recall.recall--order
+      div.recall__banner
+        img(src="./assets/images/recall-1.jpg" alt="Банер заявки.")
+      div.recall__content
+        div.recall__header
+          h2.recall__title=props.title
+          p.recall__post-title Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.
+
+        form(id=props.id).recall__form
+          <!--В input поставить уникальные id на усмотрения кодера.-->
+          div.recall__field
+            div.validator__error-container
+            label(for="tel").validator__description.recall__label Мобильный телефон
+            input(type='tel' id='tel' inputmode='tel' autocomplete='off').validator__phone.recall__input.recall__input--phone
+            
+          div.recall__field
+            div.recall__terms
+              p.recall__legal Нажимая кнопку “Заказать”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.
+              button(type='submit').recall__submit.button Заказать
+
+        div.recall__footer
+          p.recall__text Или звоните 
+            a(href="tel:+74957641634") +7 (495) 764-16-34
+          ul.recall__social-list
+            li.recall__social-item
+              a(href="#" target='_blank' rel='noopener noreferrer').recall__social-link.social-link.social-link--whatsapp
+                svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                  use(href="#icon-whatsapp")
+            li.recall__social-item
+              a(href="#" target='_blank' rel='noopener noreferrer').recall__social-link.social-link.social-link--telegram
+                svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                  use(href="#icon-telegram")
+            li.recall__social-item
+              a(href="#" target='_blank' rel='noopener noreferrer').recall__social-link.social-link.social-link--viber
+                svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                  use(href="#icon-viber")
+
+
+  if props.offer
+    div.recall.recall--offer
+      div.recall__banner
+        img(src="./assets/images/recall-1.jpg" alt="Банер заявки.")
+      div.recall__content
+        div.recall__header
+          h2.recall__title=props.title
+          p.recall__post-title Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.
+
+        form(id=props.id).recall__form
+          <!--В input поставить уникальные id на усмотрения кодера.-->
+          div.recall__field
+            div.validator__error-container
+            label(for='name').validator__text.validator__description.recall__label Название компании*
+            input(type='text' id='name' autocomplete='off').validator__textarea.recall__input
+
+          div.recall__field
+            div.validator__error-container
+            label(for='email').validator__description.recall__label Электронная почта*
+            input(type='email' id='email' autocomplete='off').validator__mail.recall__input
+
+          div.recall__field.recall__field--wide
+            div.validator__error-container
+            label(for='text').validator__description.recall__label Опишите ваши задачи
+            textarea(id='text' autocomplete='off').recall__textarea
+            
+          div.recall__field
+            div.recall__terms
+              p.recall__legal Нажимая кнопку “Получить предложение”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.
+              button(type='submit').recall__submit.button Получить предложение
+
+        div.recall__footer
+          span.recall__must *обязательное поле
+
+
+  if props.director
+    div.recall.recall--offer
+      div.recall__banner
+        img(src="./assets/images/recall-1.jpg" alt="Банер заявки.")
+      div.recall__content
+        div.recall__header
+          h2.recall__title=props.title
+          p.recall__post-title Директор обрабатывает все сообщения <br>и&nbsp;обязательно вам ответит!
+
+        form(id=props.id).recall__form
+          <!--В input поставить уникальные id на усмотрения кодера.-->
+          div.recall__field
+            div.validator__error-container
+            label(for='email').validator__description.recall__label Электронная почта*
+            input(type='email' id='email' autocomplete='off').validator__mail.recall__input
+
+          div.recall__field.recall__field--wide
+            div.validator__error-container
+            label(for='text').validator__description.recall__label Ваше сообщение*
+            textarea(id='text' autocomplete='off').validator__textarea.recall__textarea
+            
+          div.recall__field
+            div.recall__terms
+              p.recall__legal Нажимая кнопку “Отправить сообщение”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.
+              button(type='submit').recall__submit.button Отправить сообщение
+
+        div.recall__footer
+          span.recall__must *обязательное поле
+
+  if props.checkout
+    div.recall.recall--checkout
+      div.recall__header
+        span.recall__must *обязательные поля
+
+      form(id=props.id).recall__form
+        <!--В input поставить уникальные id на усмотрения кодера.-->
+        div.recall__field.recall__field--date
+          div.validator__error-container
+          label(for='date').validator__description.recall__label Дата заказа*
+          input(type='date' id='date' autocomplete='off').validator__number.recall__input.recall__input--date
+
+        div.recall__field.recall__field--time
+          div.validator__error-container
+          label(for='time').validator__description.recall__label Время заказа*
+          input(type='time' id='time' autocomplete='off').validator__number.recall__input.recall__input--time
+
+        div.recall__field
+          div.validator__error-container
+          label(for='count').validator__description.recall__label Количество грузчиков*
+          input(type='number' id='count' inputmode='numeric' autocomplete='off' autocapitalize='off').validator__number.recall__input
+
+        div.recall__field
+          div.validator__error-container
+          label(for='address').validator__description.recall__label Адрес подачи*
+          input(type='text' id='address' autocomplete='off').validator__textarea.recall__input
+
+        div.recall__field
+          div.validator__error-container
+          label(for="tel").validator__description.recall__label Контактный номер телефона*
+          input(type='tel' id='tel' inputmode='tel' autocomplete='off').validator__phone.recall__input.recall__input--phone
+        div.recall__field
+          div.validator__error-container
+          label(for='email').validator__description.recall__label Электронная почта*
+          input(type='email' id='email' autocomplete='off').validator__mail.recall__input
+
+        div.recall__field.recall__field--wide
+          div.validator__error-container
+          label(for='text').validator__description.recall__label Комментарий к заказу
+          textarea(id='text' autocomplete='off' placeholder='Опишите более подробно груз и прочие параметры, которые вы считаете важными.').recall__textarea
+
+        div.recall__field.recall__field--wide
+          div.recall__file.validator__file
+            div.validator__file-container.recall__file-container
+              label(for='documents-99').validator__file-label.recall__file-label
+                svg(width="11" height="22" viewBox="0 0 11 22" fill="none" xmlns="http://www.w3.org/2000/svg")
+                  use(href="#icon-attach")
+                span Прикрепить файл
+              p.validator__size-warning.recall__size-warning Не&nbsp;более 3-х файлов в&nbsp;формате jpeg, gif, png, pdf, doc, docx. Размер не&nbsp;более 10&nbsp;MB.
+              input.validator__file-input(type='file' name='documents' id='documents-99' accept='.jpg, .jpeg, .gif, .png, .pdf, .doc, .docx' multiple)
+
+            div.validator__loaded.recall__loaded
+              button(type='button').validator__cleaner.recall__cleaner
+                svg(width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg")
+                  use(href='#icon-trash')
+                span Удалить файлы
+              div.validator__loaded-files
+          
+        div.recall__field.recall__field--wide
+          div.recall__terms
+            p.recall__legal Нажимая кнопку “Отправить”, Вы соглашаетесь с <a href='#' target='_blank'>политикой конфиденциальности</a> и <a href='#' target='_blank'>пользовательским соглашением</a>.
+            button(type='submit').recall__submit.button Отправить

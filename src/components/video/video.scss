@@ -1,0 +1,169 @@
+@import 'src/utils/utils.scss';
+
+.video {
+  margin: 0;
+  padding: 0;
+
+  @media(max-width: $tablet) {
+    margin-top: 45px;
+    margin-bottom: 45px;
+  }
+  @media(max-width: $phone) {
+    margin-top: 25px;
+    margin-bottom: 25px;
+  }
+
+  &:hover {
+
+    .video__link:before {
+      backdrop-filter: unset;
+    }
+  }
+
+  img {
+    margin: 0 !important;
+  }
+
+  &__wrapper {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+    background-color: #000000;
+  }
+
+  &__link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    &:before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      transition: backdrop-filter 0.5s;
+      background: rgba(14, 14, 14, 0.8);
+      backdrop-filter: blur(15px);
+      content: '';
+    }
+  }
+
+  &__media {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  &__button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 5;
+    display: none;
+    width: 86px;
+    height: 61px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+
+    @media(max-width: $phone) {
+      width: 43px;
+      height: 31px;
+    }
+
+    &--full {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform: unset;
+    }
+  }
+
+  &__button-shape {
+    transition: 0.5s;
+    fill-opacity: 0.8;
+
+    @media(max-width: $phone) {
+      width: 43px;
+      height: 31px;
+    }
+  }
+
+  &__button-play {
+    position: absolute;
+    top: 50%;
+    right: 30px;
+    fill: $white;
+    transform: translateY(-50%);
+
+    @media(max-width: $phone) {
+      right: 15px;
+      width: 12px;
+      height: 14px;
+    }
+  }
+
+  &__play-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: $black;
+    opacity: 0.5;
+  }
+
+  &__play {
+    position: relative;
+    z-index: 5;
+    transition: fill-opacity 0.5s;
+    fill-opacity: 0.8;
+
+    @media(max-width: $phone) {
+      width: 24px;
+      height: 30px;
+    }
+  }
+
+  &__text {
+    margin: 0;
+    margin-top: 19px;
+    padding: 0;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+    text-decoration: none;
+    color: $black;
+
+    @media(max-width: $phone) {
+      margin-top: 10px;
+    }
+  }
+
+  &--enabled {
+    cursor: pointer;
+
+    .video__button {
+      display: block;
+    }
+  }
+}
+
+
+.video:hover .video__button-shape,
+.video__button:focus .video__button-shape {
+  fill-opacity: 1;
+  fill: $red;
+}
+

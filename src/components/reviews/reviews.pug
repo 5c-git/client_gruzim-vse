@@ -1,0 +1,46 @@
+section.reviews
+  div.container
+    div.reviews__wrapper 
+      h2.reviews__title Отзывы довольных клиентов
+      p.reviews__post-title Часть отзывов от более чем 150 клиентов, с которыми за 10 лет нашей работы у нас сложились доверительные отношения. 
+      div.swiper-container.reviews__slider
+        ul.swiper-wrapper.reviews__list 
+          li.swiper-slide.reviews__item
+            +document-card({
+              src: './assets/images/document-1.jpg',
+              logoSrc: './assets/images/test-2.jpg',
+            })
+          li.swiper-slide.reviews__item
+            +document-card({
+              src: './assets/images/document-2.jpg',
+              logoSrc: './assets/images/document-logo-2.png',
+            })
+          li.swiper-slide.reviews__item
+            +document-card({
+              src: './assets/images/test-1.jpg',
+              logoSrc: './assets/images/document-logo-1.png',
+            })
+          li.swiper-slide.reviews__item
+            +document-card({
+              src: './assets/images/test-2.jpg',
+              logoSrc: './assets/images/document-logo-2.png',
+            })
+          li.swiper-slide.reviews__item
+            +document-card({
+              src: './assets/images/test-3.jpg',
+              logoSrc: './assets/images/document-logo-1.png',
+            })
+          li.swiper-slide.reviews__item
+            +document-card({
+              src: './assets/images/test-4.jpg',
+              logoSrc: './assets/images/document-logo-1.png',
+            })
+      div.reviews__slider-control
+        div.swiper-button-prev.reviews__arrow.reviews__arrow--prev
+          svg(width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg")
+            use(href='#icon-arrow__left')
+        div.reviews__pagination
+        div.swiper-button-next.reviews__arrow.reviews__arrow--next
+          svg(width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg")
+            use(href='#icon-arrow__right')
+

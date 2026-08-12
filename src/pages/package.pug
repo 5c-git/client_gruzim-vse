@@ -1,0 +1,12 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Оформить заказ',
+    })
+
+  include ../components/checkout/checkout

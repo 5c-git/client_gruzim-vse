@@ -1,0 +1,232 @@
+@import 'src/utils/utils.scss';
+
+.article {
+  max-width: 730px;
+
+  & > h2:first-child,
+  & > h3:first-child,
+  & > h4:first-child,
+  & > p:first-child,
+  & > ul:first-child,
+  & > ol:first-child {
+    margin-top: 0;
+  }
+
+  h2 {
+    margin: 0;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    padding: 0;
+    font-family: $title-font;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+
+    @media(max-width: $phone) {
+      margin-top: 30px;
+      font-size: 30px;
+      line-height: 35px;
+    }
+  }
+
+  h3 {
+    margin: 0;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding: 0;
+    font-family: $title-font;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 40px;
+
+    @media(max-width: $phone) {
+      margin-top: 20px;
+      font-size: 25px;
+      line-height: 30px;
+    }
+  }
+
+  h4 {
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 0;
+    font-family: $title-font;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 35px;
+
+    @media(max-width: $phone) {
+      font-size: 20x;
+      line-height: 30px;
+    }
+  }
+
+  p {
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+
+    @media(max-width: $phone) {
+      font-size: 16px;
+      line-height: 25px;
+    }
+  }
+
+  a {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+    text-decoration: none;
+    color: $blue;
+
+    @media(max-width: $phone) {
+      font-size: 16px;
+      line-height: 25px;
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  & > a {
+    display: inline-block;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  & a.button {
+    display: inline-flex;
+    min-width: 200px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: $black;
+
+    &:disabled {
+      color: $grey-3;
+      background-color: $grey;
+      cursor: not-allowed;
+    }
+
+    &:not(:disabled):hover {
+      @media(min-width: $desktop-only) {
+        text-decoration: none;
+        color: $white;
+        background-color: $black;
+      }
+    }
+  }
+
+  ol {
+    margin: 0;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 0;
+    list-style: none;
+    counter-reset: lvl1;
+
+    li {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      padding-left: 30px;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 25px;
+      counter-increment: lvl1;
+
+      @media(max-width: $phone) {
+        padding-left: 25px;
+        font-size: 16px;
+        line-height: 25px;
+      }
+
+      &:before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        content: counter(lvl1);
+      }
+
+      &:not(:first-of-type) {
+        margin-top: 10px;
+      }
+    }
+  }
+
+  ul {
+    margin: 0;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 0;
+    list-style: none;
+    counter-reset: unset;
+
+    li {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      padding-left: 30px;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 25px;
+
+      @media(max-width: $phone) {
+        padding-left: 25px;
+        font-size: 16px;
+        line-height: 25px;
+      }
+
+      &:before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        content: '•';
+      }
+
+      &:not(:first-of-type) {
+        margin-top: 10px;
+      }
+    }
+  }
+
+  figure {
+    margin-top: 50px;
+    margin-right: 0;
+    margin-bottom: 50px;
+    margin-left: 0;
+    padding: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin: 0;
+    margin-top: 20px;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+    @media(max-width: $phone) {
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+}

@@ -1,0 +1,37 @@
+mixin post-title(props)
+  if props.about
+    section.post-title
+      p.post-title__text Дескриптор или УТП, которое описывает деятельность компании в самом выгодном свете.
+      p.post-title__text Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов.
+
+  if props.service 
+    section.post-title
+      p.post-title__text Digital-агентство 5 УГЛОВ оказывает услуги в области айдентики, веб-разработки, интернет-маркетинга и медиа продакшена, используя передовые технологии и опыт сплоченной команды профессионалов.
+
+      ul.post-title__price-list
+        li.post-title__price-item
+          p.post-title__price-name Стоимость
+          span.post-title__dots
+          p.post-title__price-vaue 300 ₽/час
+        li.post-title__price-item
+          p.post-title__price-name Минимальный заказ
+          span.post-title__dots
+          p.post-title__price-vaue 4 часа
+        li.post-title__price-item
+          p.post-title__price-name Каждый последующий час
+          span.post-title__dots
+          p.post-title__price-vaue 300 ₽/час
+        li.post-title__price-item
+          p.post-title__price-name Выезд за МКАД
+          span.post-title__dots
+          p.post-title__price-vaue 5 ₽/км 
+        li.post-title__price-item
+          p.post-title__price-name Упаковочные материалы
+          span.post-title__dots
+          p.post-title__price-vaue
+            a(href="#").post-title__price-link Выбрать
+
+
+      div.post-title__warning
+       p.post-title__text Блок важного уведомления или пояснения по услуге, на который стоит обратить внимание и учесть при ее заказе.
+

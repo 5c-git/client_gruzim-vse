@@ -1,0 +1,8 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+  +error({
+    notFound: 'true',
+  })

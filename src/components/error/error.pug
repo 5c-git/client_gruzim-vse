@@ -1,0 +1,34 @@
+mixin error(props)
+  section.error
+    div.container 
+      div.error__wrapper
+
+        if props.notFound
+          h1.error__title Ошибка 404
+          p.error__post-title Запрашиваемая страница не найдена.
+          div.error__nav 
+            p.error__nav-title Возможно, вы искали что-то из этого:
+            ul.error__nav-list
+              li.error__nav-item
+                a(href="").error__nav-link На главную
+              li.error__nav-item
+                a(href="").error__nav-link Услуги
+              li.error__nav-item
+                a(href="").error__nav-link О компании
+              li.error__nav-item
+                a(href="").error__nav-link Контакты
+
+        if props.working
+          div.error__img
+            img(src='./assets/images/icon-working.svg' width='100' height='100' alt="Иконка страницы разработки.")
+          h1.error__title Страница на доработке
+          div.error__nav
+            ul.error__nav-list
+              li.error__nav-item
+                a(href="").error__nav-link На главную
+              li.error__nav-item
+                a(href="").error__nav-link Услуги
+              li.error__nav-item
+                a(href="").error__nav-link О компании
+              li.error__nav-item
+                a(href="").error__nav-link Контакты

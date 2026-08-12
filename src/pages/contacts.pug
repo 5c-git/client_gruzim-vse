@@ -1,0 +1,29 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Контакты',
+    })
+    +arrow({
+      back: true,
+      text: 'Назад',
+    })
+
+  +content({
+    column: true,
+  })
+    include ../components/contacts/contacts
+    include ../components/directions/directions
+
+  +content({
+    form: true,
+  })
+    +recall({
+      talk: true,
+      title: 'Обратная связь',
+      id: 'talk-1',
+    })

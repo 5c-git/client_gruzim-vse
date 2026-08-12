@@ -1,0 +1,83 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Вакансии',
+    })
+    +arrow({
+      back: true,
+      text: 'Назад',
+    })
+
+  +content({
+    column: true,
+    vacancy: true,
+  })
+    +vacancies({})
+      +accordion({
+        title: 'Кладовщик (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+      +accordion({
+        title: 'Специалист отдела поддержки (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+      +accordion({
+        title: 'Специалист по доставке грузов (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+      +accordion({
+        title: 'Старший специалист по доставке грузов (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+    +vacancies({
+      title: 'Наименование отдела',
+    })
+      +accordion({
+        title: 'Кладовщик (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+      +accordion({
+        title: 'Специалист отдела поддержки (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+    +vacancies({
+      title: 'Наименование отдела',
+    })
+      +accordion({
+        title: 'Кладовщик (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+      +accordion({
+        title: 'Специалист отдела поддержки (Москва)'
+      })
+        +article({
+          resume: true,
+        })
+
+  +content({
+    form: true,
+  })
+    +recall({
+      talk: true,
+      title: 'Отправить резюме',
+      id: 'resume-1',
+    })

@@ -1,0 +1,41 @@
+section.directions
+  h2.directions__title Схема проезда
+  ul.directions__list 
+    li.directions__item
+      p.directions__item-title Своим ходом:
+      ul.directions__metro-list
+        li.directions__metro-item
+          div(style='color: #52C829').directions__metro-marker
+          div.directions__metro-info
+            p.directions__metro-name Павелецкая
+            p.directions__metro-way Выход №2, далее на автобусе №56 до остановки Сахарорафинадный завод;
+        li.directions__metro-item
+          div(style='color: #EF761F').directions__metro-marker
+          div.directions__metro-info
+            p.directions__metro-name Третьяковская
+            p.directions__metro-way Выход №4, далее на автобусе № 32 до остановки Пищекомбинат;
+
+    li.directions__item
+      p.directions__item-title На автомобиле:
+      p.directions__item-text Съезд с МКАД 49-й км на улицу Рябиновую. По ходу движения с левой стороны — офисное здание с вывеской «5 УГЛОВ»;<br> Из центра — с Можайского шоссе поворот на улицу Рябиновую. По ходу движения с правой стороны — офисное здание с вывеской «5 УГЛОВ».
+
+    li.directions__item
+      p.directions__item-title Отправить координаты в:
+      div.directions__export
+        ul.directions__export-list
+          li.directions__export-item 
+            a(href="#" target='_blank' rel='noopener noreferrer').directions__export-link Яндекс.Навигатор
+          li.directions__export-item 
+            a(href="#" target='_blank' rel='noopener noreferrer').directions__export-link Яндекс.Карты
+          li.directions__export-item 
+            a(href="#" target='_blank' rel='noopener noreferrer').directions__export-link Google Maps
+          li.directions__export-item 
+            a(href="#" target='_blank' rel='noopener noreferrer').directions__export-link 2GIS
+        +copy({})
+ 
+      +map({
+        'x': '55.769378',
+        'y': '37.638512',
+        'text': 'Ул. Ленина д.10 офис 410',
+      })
+

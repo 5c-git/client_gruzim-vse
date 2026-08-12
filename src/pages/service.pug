@@ -1,0 +1,60 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Стандартные работы',
+    })
+  +content({
+    column: true,
+    menu: true,
+  })
+    +post-title({
+      service: true,
+    })
+    +article({})
+  include ../components/how/how
+
+  +content({
+    column: true,
+    title: 'Вопросы и ответы',
+  })
+    +questions({})
+      +accordion({
+        title: 'Сколько стоит доставка по Москве?'
+      })
+        +article({
+          question: true,
+        })
+      +accordion({
+        title: 'Я хотел приобрести фанеру, но мне нужно нарезать ее на части. Могу ли я рассчитывать на то что вы нарежете, по размерам и доставите по адресу данный товар?'
+      })
+        +article({
+          question: true,
+        })
+      +accordion({
+        title: 'Сколько стоит доставка по Москве?'
+      })
+        +article({
+          question: true,
+        })
+      +accordion({
+        title: 'Сколько стоит доставка по Москве?'
+      })
+        +article({
+          question: true,
+        })
+  include ../components/orders/orders
+  include ../components/reviews/reviews
+
+  +content({
+    form: true,
+  })
+    +recall({
+      order: true,
+      title: 'Заказать',
+      id: 'order-1',
+    })

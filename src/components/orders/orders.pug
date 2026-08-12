@@ -1,0 +1,85 @@
+section.orders
+  div.container
+    div.orders__wrapper
+      h2.orders__title Примеры заказов
+      p.orders__post-title Для вашего удобства мы показали примеры рассчетов по ранее выполненным заказам.
+      div.swiper-container.orders__slider
+        ul.swiper-wrapper.orders__list 
+          li.swiper-slide.orders__item
+            +order-card({
+              title: 'Переезд компании в новый офис',
+              description: 'Необходимо перевезти 4 тонны офисной техники и мебели.',
+              list : [
+                {text: '4 грузчика 6 часов работы'},
+                {text: '1 газель на 4 часа'},
+                {text: 'Упаковочный материал'}
+              ],
+              price: '5 600 ₽',
+            })
+          li.swiper-slide.orders__item
+            +order-card({
+              title: 'Заверстать сайт для компании «Грузим всё»',
+              description: 'Необходимо заверстать 13 страниц + адаптив.',
+              list : [
+                {text: '1 верстак 60 часов работы'},
+                {text: '1 программист на 4 часа в день'},
+                {text: 'Компьютер'},
+                {text: 'Удобное кресло'},
+                {text: 'Чай, кофе и печеньки'}
+              ],
+              price: '255 600 ₽',
+            })
+          li.swiper-slide.orders__item
+            +order-card({
+              title: 'Грузчики на мероприятия (выставки / концерты)',
+              description: 'Необходимо перевезти 4 тонны офисной техники и мебели.',
+              list : [
+                {text: '4 грузчика 6 часов работы'},
+                {text: '1 газель на 4 часа'},
+                {text: 'Упаковочный материал'}
+              ],
+              price: '15 990 ₽',
+            })
+          li.swiper-slide.orders__item
+            +order-card({
+              title: 'Деликатные грузчики (стекло / хрупкие конструкции)',
+              description: 'Необходимо перевезти 4 тонны офисной техники и мебели.',
+              list : [
+                {text: '4 грузчика 6 часов работы'},
+                {text: '1 газель на 4 часа'},
+                {text: 'Упаковочный материал'}
+              ],
+              price: '5 600 ₽',
+            })
+          li.swiper-slide.orders__item
+            +order-card({
+              title: 'Переезд компании в новый офис',
+              description: 'Необходимо перевезти 4 тонны офисной техники и мебели.',
+              list : [
+                {text: '4 грузчика 6 часов работы'},
+                {text: '1 газель на 4 часа'},
+                {text: 'Упаковочный материал'}
+              ],
+              price: '5 600 ₽',
+            })
+          li.swiper-slide.orders__item
+            +order-card({
+              title: 'Переезд компании в новый офис',
+              description: 'Необходимо перевезти 4 тонны офисной техники и мебели.',
+              list : [
+                {text: '4 грузчика 6 часов работы'},
+                {text: '1 газель на 4 часа'},
+                {text: 'Упаковочный материал'}
+              ],
+              price: '5 600 ₽',
+            })
+      div.orders__slider-control
+        div.swiper-button-prev.orders__arrow.orders__arrow--prev
+          svg(width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg")
+            use(href='#icon-arrow__left')
+        div.orders__pagination
+        div.swiper-button-next.orders__arrow.orders__arrow--next
+          svg(width="29" height="24" viewBox="0 0 29 24" xmlns="http://www.w3.org/2000/svg")
+            use(href='#icon-arrow__right')
+
+

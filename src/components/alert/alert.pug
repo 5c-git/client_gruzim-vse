@@ -1,0 +1,42 @@
+mixin alert(props)
+  //- if props.transport
+  //-   section.alert.alert--transport
+  //-     div.alert__container
+  //-       p.alert__title Заявка отправлена! 
+  //-       p.alert__text Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует о&nbsp;дальнейших шагах.
+  //-     button(type="button" arial-label="Закрыть всплывающее окно").alert__close
+
+  //- if props.talk
+  //-   section.alert.alert--talk
+  //-     div.alert__container
+  //-       p.alert__title Заявка отправлена! 
+  //-       p.alert__text Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует о&nbsp;дальнейших шагах.
+  //-     button(type="button" arial-label="Закрыть всплывающее окно").alert__close
+
+  if props.offer
+    section.alert.alert--offer.alert--beige
+      div.alert__container
+        p.alert__title Заявка отправлена! 
+        p.alert__text Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует о&nbsp;дальнейших шагах.
+      button(type="button" arial-label="Закрыть всплывающее окно").alert__close
+
+  //- if props.order
+  //-   section.alert.alert--order
+  //-     div.alert__container
+  //-       p.alert__title Заявка отправлена! 
+  //-       p.alert__text Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует о&nbsp;дальнейших шагах.
+  //-     button(type="button" arial-label="Закрыть всплывающее окно").alert__close
+
+  //- if props.director
+  //-   section.alert.alert--director
+  //-     div.alert__container
+  //-       p.alert__title Заявка отправлена! 
+  //-       p.alert__text Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует о&nbsp;дальнейших шагах.
+  //-     button(type="button" arial-label="Закрыть всплывающее окно").alert__close
+
+  if props.resume
+    section.alert.alert--resume.alert--beige
+      div.alert__container
+        p.alert__title Резюме отправлено! 
+        p.alert__text Наш менеджер свяжется с&nbsp;вами и&nbsp;проконсультирует.
+      button(type="button" arial-label="Закрыть всплывающее окно").alert__close

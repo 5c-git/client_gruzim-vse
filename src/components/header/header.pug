@@ -1,0 +1,111 @@
+header.header
+  div.container
+    div.header__mobile
+      a(href="#").header__logo
+        img(src='./assets/images/logo-header-tablet.svg' width='112' height='35' alt='Логотип «Грузим всё»')
+      button(type='button').header__burger
+        span
+    div.header__wrapper
+      a(href="#").header__logo
+        picture 
+          source(media='(max-width: 1169px)' srcset='./assets/images/logo-header-tablet.svg')
+          img(src='./assets/images/logo-header-desktop.svg' width='81' height='77' alt='Логотип «Грузим всё»')
+      nav.header__nav
+        ul.header__list
+
+          li.header__item.header__item--sub
+            a(href="#").header__link
+              span.header__link-description Цены <br>за 2021 <br>год
+              p.header__link-text Услуги
+            button(type='button').header__sub-arrow
+            div.header__sub-container 
+              button(type='button').header__sub-back Услуги
+
+              ul.header__sub-list
+                li.header__sub-item 
+                  a(href="#").header__sub-link Стандартные работы
+                li.header__sub-item 
+                  a(href="#").header__sub-link Грузчики на склад/производство
+                li.header__sub-item 
+                  a(href="#").header__sub-link Разгрузка машин/контейнеров
+                li.header__sub-item 
+                  a(href="#").header__sub-link Такелажные работы
+                li.header__sub-item 
+                  a(href="#").header__sub-link Квартирный переезд
+                li.header__sub-item 
+                  a(href="#").header__sub-link Грузчики на мероприятия (выставки / концерты)
+                li.header__sub-item 
+                  a(href="#").header__sub-link Деликатные грузчики (стекло/хрупкие конструкции)
+                li.header__sub-item 
+                  a(href="#").header__sub-link Вывоз строительного мусора
+                li.header__sub-item 
+                  a(href="#").header__sub-link Стройматериалы
+                li.header__sub-item 
+                  a(href="#").header__sub-link Упаковка
+                li.header__sub-item 
+                  a(href="#").header__sub-link Авто-транспорт
+
+          li.header__item.header__item--sub
+            a(href="#").header__link
+              span.header__link-description Как работаем, <br>вакансии <br>и др.
+              p.header__link-text О компании
+            button(type='button').header__sub-arrow
+            div.header__sub-container 
+              button(type='button').header__sub-back О компании
+              ul.header__sub-list
+                li.header__sub-item 
+                  a(href="#").header__sub-link Как мы работаем
+                li.header__sub-item 
+                  a(href="#").header__sub-link Вакансии
+                li.header__sub-item 
+                  a(href="#").header__sub-link Контакты
+
+          li.header__item
+            a(href="#").header__link
+              span.header__link-description Скотч, <br>лента, <br>коробки и др.
+              p.header__link-text Оформить заказ
+
+          li.header__item
+            a(href="#").header__link
+              span.header__link-description Возим <br>от 1 кг <br>до 20 тонн
+              p.header__link-text Транспорт
+
+          li.header__item
+            a(href="#").header__link
+              span.header__link-description Номера <br>всех <br>отделов
+              p.header__link-text Контакты
+
+      div.header__contacts 
+        ul.header__contacts-list
+          li.header__contacts-item
+            a(href="tel:+74957641634").header__contacts-link
+              span.header__link-description Принимаем <br>заявки с 9 до 18. <br>грузим&nbsp;круглосуточно!
+              p.header__contacts-text +7 (495) 764-16-34
+
+            ul.header__sub-list
+
+              li.header__sub-item 
+                a(href="#" target='_blank' rel='noopener noreferrer').header__social-link.social-link.social-link--max
+                  svg(width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg")
+                    use(href="#icon-max")
+                  p.header__social-description Написать в MAX
+
+              li.header__sub-item 
+                a(href="#" target='_blank' rel='noopener noreferrer').header__social-link.social-link.social-link--whatsapp
+                  svg(width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg")
+                    use(href="#icon-whatsapp")
+                  p.header__social-description Написать в WhatsApp
+
+              li.header__sub-item 
+                a(href="#" target='_blank' rel='noopener noreferrer').header__social-link.social-link.social-link--telegram
+                  svg(width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg")
+                    use(href="#icon-telegram")
+                  p.header__social-description Написать в Telegram
+
+              li.header__sub-item 
+                a(href="#" target='_blank' rel='noopener noreferrer').header__social-link.social-link.social-link--viber
+                  svg(width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg")
+                    use(href="#icon-viber")
+                  p.header__social-description Написать в Viber
+
+        button.header__button.button.js-order Быстрый заказ

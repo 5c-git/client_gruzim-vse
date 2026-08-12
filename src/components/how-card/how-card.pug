@@ -1,0 +1,7 @@
+mixin how-card(props)
+  div.how-card
+    div.how-card__banner
+      img(src=props.src alt="Банер особенностей для юр.лиц.")
+    div.how-card__content
+      p.how-card__name=props.title
+      p.how-card__description=props.text

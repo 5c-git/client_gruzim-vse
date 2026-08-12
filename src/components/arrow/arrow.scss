@@ -1,0 +1,61 @@
+@import 'src/utils/utils.scss';
+
+.arrow {
+  margin: 0;
+  padding: 0;
+
+  &__link {
+    position: relative;
+    display: inline-grid;
+    align-items: center;
+    font-family: $main-font;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    text-decoration: none;
+    color: $black;
+    grid-auto-flow: column;
+    grid-column-gap: 15px;
+
+    @media(max-width: $tablet) {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 25px;
+    }
+    @media(max-width: $phone) {
+      font-size: 0;
+    }
+
+    svg {
+      transition: transform 0.3s;
+      fill: currentColor;
+    }
+
+    &--back {
+
+      &:hover {
+
+        svg {
+          transform: translateX(-5px);
+        }
+      }
+    }
+  }
+}
+
+.container > .arrow {
+  position: absolute;
+  right: 30px;
+  bottom: 11px;
+  text-align: right;
+
+  @media(max-width: $tablet) {
+    bottom: 3px;
+  }
+  @media(max-width: $phone) {
+    position: initial;
+    right: unset;
+    bottom: unset;
+    text-align: left;
+  }
+}

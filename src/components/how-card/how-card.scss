@@ -1,0 +1,69 @@
+@import 'src/utils/utils.scss';
+
+.how-card {
+  display: grid;
+  align-items: flex-start;
+  grid-template-columns: min-content 1fr;
+  grid-column-gap: 20px;
+
+  @media(max-width: $phone) {
+    grid-column-gap: 10px;
+  }
+
+  &__banner {
+    display: flex;
+    width: 80px;
+    height: 80px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid $grey;
+    border-radius: 50%;
+
+    @media(max-width: $phone) {
+      width: 60px;
+      height: 60px;
+      border-color: $grey-3;
+    }
+
+    img {
+      display: block;
+      width: auto;
+      max-width: 75%;
+      height: auto;
+      max-height: 75%;
+
+      @media(max-width: $phone) {
+        max-width: 60%;
+        max-height: 60%;
+      }
+    }
+  }
+
+  &__name {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+
+    @media(max-width: $phone) {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+
+  &__description {
+    margin: 0;
+    margin-top: 2px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+
+    @media(max-width: $phone) {
+      margin-top: 5px;
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+}

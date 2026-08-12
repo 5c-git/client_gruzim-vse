@@ -1,0 +1,68 @@
+@import 'src/utils/utils.scss';
+
+.title {
+  position: relative;
+  margin-top: 40px;
+  margin-bottom: 70px;
+  padding: 0;
+  font-family: $title-font;
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 75px;
+  color: $black;
+
+  @media(max-width: $tablet) {
+    font-size: 48px;
+    line-height: 50px;
+  }
+  @media(max-width: $phone) {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 35px;
+    line-height: 40px;
+  }
+
+  // .arrow {
+  //   position: relative;
+  //   bottom: 11px;
+  //   text-align: right;
+
+  //   @media(max-width: $phone) {
+  //     bottom: unset;
+  //     text-align: left;
+  //   }
+  // }
+
+  // &__wrapper {
+  //   display: grid;
+  //   align-items: flex-end;
+  //   grid-template-columns: 1fr 350px;
+  //   grid-gap: 30px;
+
+  //   @media(max-width: $tablet) {
+  //     grid-template-columns: 1fr 250px;
+  //   }
+  //   @media(max-width: $phone) {
+  //     grid-template-columns: 1fr;
+  //     grid-gap: 15px;
+  //   }
+  // }
+
+  // &__main-text {
+  //   margin: 0;
+  //   padding: 0;
+  //   font-family: $title-font;
+  //   font-size: 70px;
+  //   font-weight: 700;
+  //   line-height: 75px;
+
+  //   @media(max-width: $tablet) {
+  //     font-size: 48px;
+  //     line-height: 50px;
+  //   }
+  //   @media(max-width: $phone) {
+  //     font-size: 35px;
+  //     line-height: 40px;
+  //   }
+  // }
+}

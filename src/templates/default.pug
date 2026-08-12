@@ -1,0 +1,122 @@
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    meta(name="format-detection" content="telephone=no")
+    meta(name="theme-color" content="#231f20")
+
+    <link rel="preload" href="./assets/fonts/YanoneKaffeesatz/YanoneKaffeesatz-700.woff" as="font" crossorigin="anonymous">
+    //- favicons
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="./assets/favicons/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="./assets/favicons/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="./assets/favicons/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="./assets/favicons/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="./assets/favicons/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="./assets/favicons/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="./assets/favicons/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="./assets/favicons/apple-touch-icon-152x152.png" />
+    <link rel="icon" type="image/png" href="./assets/favicons/favicon-196x196.png" sizes="196x196" />
+    <link rel="icon" type="image/png" href="./assets/favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="./assets/favicons/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="./assets/favicons/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="./assets/favicons/favicon-128.png" sizes="128x128" />
+    <meta name="application-name" content="&nbsp;"/>
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="./assets/favicons/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="./assets/favicons/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="./assets/favicons/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="./assets/favicons/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="./assets/favicons/mstile-310x310.png" />
+    //- favicons
+
+    title Грузим всё
+
+    //- место для подключения стилей jquery библиотек
+    //- link(href='libsJQ/test.css' rel='stylesheet')
+
+  body
+    block mixins
+      include ../components/title/title
+      include ../components/post-title/post-title
+      include ../components/video/video
+      include ../components/alert/alert
+      include ../components/modal/modal
+      include ../components/accordion/accordion
+      include ../components/service-card/service-card
+      include ../components/transport-card/transport-card
+      include ../components/document-card/document-card
+      include ../components/how-card/how-card
+      include ../components/order-card/order-card
+      include ../components/content/content
+      include ../components/recall/recall
+      include ../components/seo/seo
+      include ../components/article/article
+      include ../components/arrow/arrow
+      include ../components/questions/questions
+      include ../components/vacancies/vacancies
+      include ../components/error/error
+      include ../components/copy/copy
+      include ../components/map/map
+      include ../components/discount/discount
+
+    block header
+      include ../components/header/header
+    
+    main
+      block main
+
+    block footer
+      include ../components/footer/footer
+      include ../components/widget/widget
+      include ../components/up/up
+    
+    include ../components/alert-wrapper/alert-wrapper
+
+    template#modal--order
+      +modal({
+        order: true,
+      })
+
+    template#modal--offer
+      +modal({
+        offer: true,
+      })
+
+    template#modal--director
+      +modal({
+        director: true,
+      })
+
+    template#alert--offer
+      +alert({
+        offer: true,
+      })
+
+    template#alert--resume
+      +alert({
+        resume: true,
+      })
+
+    //- template#alert--transport
+    //-   +alert({
+    //-     transport: true,
+    //-   })
+    //- template#alert--talk
+    //-   +alert({
+    //-     talk: true,
+    //-   })
+    //- template#alert--order
+    //-   +alert({
+    //-     order: true,
+    //-   })
+    //- template#alert--director
+    //-   +alert({
+    //-     director: true,
+    //-   })
+
+    template#cookie
+      include ../components/cookie/cookie
+
+
+    //- jQuery скрипты    
+    block meta

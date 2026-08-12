@@ -1,0 +1,11 @@
+mixin order-card(props)
+  div.order-card
+    span.order-card__title=props.title 
+    p.order-card__description=props.description 
+    ul.order-card__list
+      if props.list 
+        each item in props.list 
+          li.order-card__item=item.text
+    p.order-card__price Итого:
+      span.order-card__price-value=props.price
+

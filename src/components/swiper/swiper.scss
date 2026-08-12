@@ -1,0 +1,60 @@
+@import 'src/utils/utils.scss';
+
+.swiper-button-prev {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  color: $black;
+  transition: transform 0.3s;
+  outline: none;
+  cursor: pointer;
+
+  &:not(.swiper-button-disabled):hover {
+    @media(min-width: $desktop-only) {
+      transform: translateX(-5px);
+    }
+  }
+
+  svg {
+    fill: currentColor;
+  }
+}
+
+.swiper-button-next {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  color: $black;
+  transition: transform 0.3s;
+  outline: none;
+  cursor: pointer;
+
+  &:not(.swiper-button-disabled):hover {
+    @media(min-width: $desktop-only) {
+      transform: translateX(5px);
+    }
+  }
+
+  svg {
+    fill: currentColor;
+  }
+}
+
+.swiper-button-disabled {
+  color: $grey-3;
+}
+
+.swiper-pagination-bullet {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background-color: rgba(50, 50, 50, 0.1);
+  transition: background-color 0.3s;
+  transform: rotate(45deg);
+}
+
+.swiper-pagination-bullet-active {
+  background-color: $black;
+}

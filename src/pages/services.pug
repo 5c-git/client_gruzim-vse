@@ -1,0 +1,68 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Услуги',
+    })
+  +content({
+    grid: true,
+  })
+    +service-card({
+      src: './assets/images/service-1.jpg',
+      text: 'Стандартные работы',
+    })
+    +service-card({
+      src: './assets/images/service-2.jpg',
+      text: 'Грузчики на склад/производство',
+    })
+    +service-card({
+      src: './assets/images/service-3.jpg',
+      text: 'Разгрузка машин/контейнеров',
+    })
+    +service-card({
+      src: './assets/images/service-4.jpg',
+      text: 'Такелажные работы',
+    })
+    +service-card({
+      src: './assets/images/service-5.jpg',
+      text: 'Квартирный переезд',
+    })
+    +service-card({
+      src: './assets/images/service-2.jpg',
+      text: 'Грузчики на мероприятия (выставки / концерты)',
+    })
+    +service-card({
+      src: './assets/images/service-3.jpg',
+      text: 'Деликатные грузчики (стекло/хрупкие конструкции)',
+    })
+    +service-card({
+      src: './assets/images/service-1.jpg',
+      text: 'Услуги разнорабочих',
+    })
+    +service-card({
+      src: './assets/images/service-4.jpg',
+      text: 'Вывоз строительного мусора',
+    })
+    +service-card({
+      src: './assets/images/service-5.jpg',
+      text: 'Стройматериалы',
+    })
+    +service-card({
+      src: './assets/images/service-2.jpg',
+      text: 'Упаковка',
+    })
+    +service-card({
+      src: './assets/images/service-3.jpg',
+      text: 'Авто-транспорт',
+    })
+    +service-card({
+      src: './assets/images/service-5.jpg',
+      text: 'Квартирный переезд',
+    })
+  +seo({
+    src: './assets/images/test-2.jpg'
+  })

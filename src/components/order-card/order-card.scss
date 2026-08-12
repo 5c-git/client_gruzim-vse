@@ -1,0 +1,130 @@
+@import 'src/utils/utils.scss';
+
+.order-card {
+  display: flex;
+  max-width: 350px;
+  height: 100%;
+  flex-direction: column;
+  margin: 0 auto;
+  padding-top: 24px;
+  padding-right: 29px;
+  padding-bottom: 29px;
+  padding-left: 29px;
+  border: 1px solid $grey;
+  text-align: left;
+  text-decoration: none;
+  color: $black;
+  background-color: $white;
+
+  @media(max-width: $phone) {
+    padding-top: 14px;
+    padding-right: 14px;
+    padding-bottom: 14px;
+    padding-left: 14px;
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 15px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+
+    @media(max-width: $phone) {
+      font-size: 18px;
+    }
+  }
+
+  &__description {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+    &:not(:first-of-type) {
+      margin-top: 5px;
+    }
+  }
+
+  &__list {
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding: 0;
+    list-style: none;
+
+    @media(max-width: $phone) {
+      margin-top: 15px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__item {
+    position: relative;
+    padding-left: 20px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+    &:not(:first-of-type) {
+      margin-top: 5px;
+    }
+
+    &:before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 20px;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      content: '•';
+    }
+  }
+
+  &__price {
+    position: relative;
+    margin: 0;
+    margin-top: auto;
+    padding: 0;
+    padding-top: 20px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: $grey-3;
+
+    @media(max-width: $phone) {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &:before {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 1px;
+      background-color: $grey;
+      content: '';
+    }
+  }
+
+  &__price-value {
+    margin: 0;
+    margin-left: 10px;
+    padding: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 35px;
+    color: $black;
+
+    @media(max-width: $phone) {
+      margin-top: 5px;
+      margin-left: 0;
+      font-size: 20px;
+      line-height: 30px;
+    }
+  }
+}

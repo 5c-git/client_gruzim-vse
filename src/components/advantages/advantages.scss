@@ -1,0 +1,123 @@
+@import 'src/utils/utils.scss';
+
+.advantages {
+  padding-top: 70px;
+  padding-bottom: 90px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: $beige;
+  background-image: url('../assets/images/background-desktop.jpg');
+
+  @media(max-width: $phone) {
+    padding-top: 30px;
+    padding-bottom: 50px;
+    background-image: url('../assets/images/background-mobile.jpg');
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 30px;
+    padding: 0;
+    font-family: $title-font;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 75px;
+
+    @media(max-width: $tablet) {
+      font-size: 48px;
+      line-height: 50px;
+    }
+    @media(max-width: $phone) {
+      margin-bottom: 10px;
+      font-size: 35px;
+      line-height: 40px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    margin: 0;
+    margin-top: 50px;
+    padding: 0;
+    list-style: none;
+    grid-template-columns: repeat(auto-fill, minmax(390px, 1fr));
+    grid-column-gap: 30px;
+    grid-row-gap: 50px;
+
+    @media(max-width: $phone) {
+      margin-top: 30px;
+      grid-template-columns: 1fr;
+      grid-column-gap: 0;
+      grid-row-gap: 25px;
+    }
+  }
+
+  &__item {
+    display: grid;
+    align-items: center;
+    grid-template-columns: min-content 1fr;
+    grid-column-gap: 20px;
+
+    @media(max-width: $phone) {
+      grid-column-gap: 10px;
+    }
+  }
+
+  &__banner {
+    display: flex;
+    width: 80px;
+    height: 80px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid $grey;
+    border-radius: 50%;
+
+    @media(max-width: $phone) {
+      width: 60px;
+      height: 60px;
+      border-color: $grey-3;
+    }
+
+    img {
+      display: block;
+
+      @media(max-width: $phone) {
+        width: auto;
+        max-width: 60%;
+        height: auto;
+        max-height: 60%;
+      }
+    }
+  }
+
+  &__content {}
+
+  &__name {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+
+    @media(max-width: $phone) {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+
+  &__description {
+    margin: 0;
+    margin-top: 2px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+
+    @media(max-width: $phone) {
+      margin-top: 5px;
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+}

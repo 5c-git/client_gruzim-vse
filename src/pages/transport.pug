@@ -1,0 +1,70 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Грузовой транспорт',
+    })
+  +content({
+    grid: true,
+  })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-1.jpg',
+    })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-2.jpg',
+    })
+    +transport-card({
+      medium: true,
+      src: './assets/images/service-3.jpg',
+    })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-4.jpg',
+    })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-5.jpg',
+    })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-1.jpg',
+    })
+    +transport-card({
+      medium: true,
+    })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-3.jpg',
+    })
+    +transport-card({
+      medium: true,
+      src: './assets/images/service-4.jpg',
+    })
+    +transport-card({
+      src: './assets/images/service-5.jpg',
+    })
+    +transport-card({
+      medium: true,
+      src: './assets/images/service-1.jpg',
+    })
+    +transport-card({
+      medium: true,
+      src: './assets/images/service-2.jpg',
+    })
+    +transport-card({
+      medium: true,
+      src: './assets/images/service-3.jpg',
+    })
+    +transport-card({
+      small: true,
+      src: './assets/images/service-4.jpg',
+    })
+  +seo({
+    src: './assets/images/test-1.jpg'
+  })

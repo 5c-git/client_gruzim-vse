@@ -1,0 +1,79 @@
+mixin content(props)
+  if props.grid 
+    section.content.content--grid
+      div.container
+        if props.title
+          h2.content__title=props.title
+        div.content__wrapper
+          block
+
+  if props.main 
+    section.content.content--grid.content--main-page
+      div.container
+        if props.title
+          h2.content__title=props.title
+        div.content__wrapper
+          block
+        a(href="#").content__button.button=props.button
+
+  if props.column
+    section.content.content--column
+      div.container
+        if props.title
+          h2.content__title=props.title
+        div.content__wrapper
+          div.content__main
+            block
+
+          div.content__side-bar
+            if props.banner 
+              div.content__side-banner
+                img(src="./assets/images/title-logo.svg" alt="Логотип «Грузим всё»")
+
+            if props.vacancy
+              div.content__contacts
+                p.content__contacts-title Отдел кадров
+                p.content__contacts-text ПН-ПТ. с 9:00 до 18:00
+                div.content__contacts-links
+                  a(href="tel:+74957941634").content__contacts-link +7 (495) 794-16-34
+                  a(href="mailto:HR@gruzim-vse.com").content__contacts-link HR@gruzim-vse.com
+
+            if props.menu 
+              div.content__nav 
+                div.content__nav-wrapper
+                  p.content__nav-title Смотрите также:
+                  ul.content__nav-list 
+                    li.content__nav-item
+                      <!--Текущий пункт без атрибута 'href', это нужно для стилей.-->
+                      a.content__nav-link Стандартные работы
+                    li.content__nav-item
+                      a(href="#").content__nav-link Грузчики на склад / производство
+                    li.content__nav-item
+                      a(href="#").content__nav-link Такелажные работы
+                    li.content__nav-item
+                      a(href="#").content__nav-link Квартирный переезд
+                    li.content__nav-item
+                      a(href="#").content__nav-link Офисный переезд
+                    li.content__nav-item
+                      a(href="#").content__nav-link Грузчики на мероприятия (выставки / концерты)
+                    li.content__nav-item
+                      a(href="#").content__nav-link Деликатные грузчики (стекло / хрупкие конструкции)
+                    li.content__nav-item
+                      a(href="#").content__nav-link Услуги разнорабочих
+                    li.content__nav-item
+                      a(href="#").content__nav-link Вывоз строительного мусора
+                    li.content__nav-item
+                      a(href="#").content__nav-link Стройматериалы
+                    li.content__nav-item
+                      a(href="#").content__nav-link Автотранспорт
+                    li.content__nav-item
+                      a(href="#").content__nav-link Упаковка
+                button(type='button').content__nav-toggle Смотрите также
+
+
+
+  if props.form
+    section.content.content--form#form
+      div.container
+        div.content__wrapper
+          block

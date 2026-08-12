@@ -1,0 +1,27 @@
+mixin transport-card(props)
+  if props.small
+    div.transport-card
+      div.transport-card__banner
+        if props.src
+          <!--Рекомендуемые размеры картинок 448х262-->
+          img(src=props.src alt="Баннер транспорта.")
+      div.transport-card__content
+        span.transport-card__name Газель (до 3 т)
+        p.transport-card__description Минимальное время 4&nbsp;часа 6&nbsp;800&nbsp;₽
+        p.transport-card__description Дополнительно 100&nbsp;₽/км за&nbsp;МКАД
+        span.transport-card__price 1 700 ₽/час
+        button(type="button").transport-card__button.button.js-order Заказать
+
+  else if props.medium
+    div.transport-card
+      div.transport-card__banner
+        if props.src
+          <!--Рекомендуемые размеры картинок 448х262-->
+          img(src=props.src alt="Баннер транспорта.")
+      div.transport-card__content
+        span.transport-card__name Газель (до 3 т)
+        p.transport-card__description Минимальное время 24&nbsp;часа 16&nbsp;800&nbsp;₽
+        p.transport-card__description Дополнительно 100&nbsp;₽/км за&nbsp;МКАД
+        p.transport-card__description Дополнительно 1&nbsp;000&nbsp;₽ за&nbsp;допольного грузчика
+        span.transport-card__price 1 700 ₽/час
+        button(type="button").transport-card__button.button.js-order Заказать

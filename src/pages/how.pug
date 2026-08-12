@@ -1,0 +1,77 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'Как мы работаем',
+    })
+    +arrow({
+      back: true,
+      text: 'Назад',
+    })
+
+  +content({
+    column: true,
+  })
+    +article({})
+  include ../components/how/how
+  include ../components/advantages/advantages
+
+  +content({
+    column: true,
+    title: 'Вопросы и ответы',
+  })
+    +questions({})
+      +accordion({
+        title: 'Сколько стоит доставка по Москве?'
+      })
+        +article({
+          question: true,
+        })
+      +accordion({
+        title: 'Я хотел приобрести фанеру, но мне нужно нарезать ее на части. Могу ли я рассчитывать на то что вы нарежете, по размерам и доставите по адресу данный товар?'
+      })
+        +article({
+          question: true,
+        })
+      +accordion({
+        title: 'Сколько стоит доставка по Москве?'
+      })
+        +article({
+          question: true,
+        })
+      +accordion({
+        title: 'Сколько стоит доставка по Москве?'
+      })
+        +article({
+          question: true,
+        })
+
+  +content({
+    form: true,
+  })
+    +recall({
+      talk: true,
+      title: 'Обсудим ваши задачи?',
+      id: 'talk-1',
+    })
+
+  +content({
+    grid: true,
+    title: 'Может заинтересовать',
+  })
+    +service-card({
+      src: './assets/images/interesting-1.jpg',
+      text: 'Как мы работаем',
+    })
+    +service-card({
+      src: './assets/images/interesting-2.jpg',
+      text: 'Вакансии',
+    })
+    +service-card({
+      src: './assets/images/interesting-3.jpg',
+      text: 'Контакты',
+    })

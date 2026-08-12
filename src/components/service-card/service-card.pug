@@ -1,0 +1,8 @@
+mixin service-card(props)
+  a(href="#").service-card
+    div.service-card__banner
+      if props.src
+        <!--Рекомендуемые размеры картинок 448х262-->
+        img(src=props.src alt="Банер услуги")
+    p.service-card__description=props.text
+

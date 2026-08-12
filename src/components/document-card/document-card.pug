@@ -1,0 +1,11 @@
+mixin document-card(props)
+  div.document-card
+    div.document-card__banner
+      div.document-card__inner
+        <!-- тут ссылка для картинки в режиме просмотра -->
+        a(data-fslightbox="documents" href=props.src tabindex="-1").document-card__link
+          <!-- тут картинка для превью на странице 190x130 или 130х190 -->
+          img(src=props.src alt="Документ").document-card__img
+    div.document-card__who 
+      img(src=props.logoSrc alt="Логотип").document-card__logo
+    

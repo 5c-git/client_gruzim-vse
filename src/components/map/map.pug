@@ -1,0 +1,5 @@
+mixin map(props)
+  section.map(data-coordinatex=props.x data-coordinatey=props.y data-text=props.text)
+    div.map__ymap
+    <!-- Картинка на всякий случай если не отработает yandex-карты, рекомендуемый размер 730х410 -->
+    img(src="./assets/images/map-main-desktop.jpg" alt="Карта проезда по адресу -тут должен быть адрес-")

@@ -1,0 +1,99 @@
+@import 'src/utils/utils.scss';
+
+.social-link {
+
+  svg {
+    transition: fill 0.3s;
+    fill: $grey-3;
+  }
+
+  &--phone {
+    @media(max-width: $tablet) {
+
+      svg {
+        fill: #43d854;
+      }
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+        svg {
+          fill: #43d854;
+        }
+      }
+    }
+  }
+
+  &--mail {
+    @media(max-width: $tablet) {
+
+      svg {
+        fill: #fcc740;
+      }
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+        svg {
+          fill: #fcc740;
+        }
+      }
+    }
+  }
+
+  &--whatsapp {
+    @media(max-width: $tablet) {
+
+      svg {
+        fill: #25d366;
+      }
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+        svg {
+          fill: #25d366;
+        }
+      }
+    }
+  }
+
+  &--telegram {
+    @media(max-width: $tablet) {
+
+      svg {
+        fill: #36ade1;
+      }
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+        svg {
+          fill: #36ade1;
+        }
+      }
+    }
+  }
+
+  &--viber {
+    @media(max-width: $tablet) {
+
+      svg {
+        fill: #7f4da0;
+      }
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+        svg {
+          fill: #7f4da0;
+        }
+      }
+    }
+  }
+}

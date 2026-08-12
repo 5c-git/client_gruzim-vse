@@ -1,0 +1,46 @@
+@import 'src/utils/utils.scss';
+
+.modal {
+
+  &__container {
+    position: relative;
+    max-width: 1170px;
+    padding-right: 30px;
+    padding-left: 30px;
+    box-sizing: border-box;
+
+    @media(max-width: $phone) {
+      padding-right: 15px;
+      padding-left: 15px;
+    }
+  }
+
+  &__wrapper {
+    position: relative;
+    background-color: $white;
+  }
+
+  &__close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: $black;
+    background-color: transparent;
+    transition: color 0.3s;
+    cursor: pointer;
+
+    &:hover {
+      color: $beige;
+    }
+
+    svg {
+      stroke: currentColor;
+    }
+  }
+}

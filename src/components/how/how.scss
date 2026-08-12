@@ -1,0 +1,360 @@
+@import 'src/utils/utils.scss';
+
+.how {
+  padding-top: 70px;
+  padding-bottom: 100px;
+  background-color: $white-2;
+  overflow: hidden;
+
+  @media(max-width: $phone) {
+    padding-top: 30px;
+    padding-bottom: 50px;
+  }
+
+  &__header {
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-column-gap: 30px;
+
+    @media(max-width: $phone) {
+      grid-column-gap: 15px;
+    }
+  }
+
+  &__title-button {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: $title-font;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    color: $grey-3;
+    background-color: transparent;
+    cursor: pointer;
+
+    @media(max-width: $tablet) {
+      font-size: 30px;
+      line-height: 35px;
+    }
+
+    &--active {
+      color: $black;
+    }
+  }
+
+  &__title-text {
+
+    &--desktop {
+      display: inline-block;
+
+      @media(max-width: $phone) {
+        display: none;
+      }
+    }
+
+    &--mobile {
+      display: none;
+
+      @media(max-width: $phone) {
+        display: inline-block;
+      }
+    }
+  }
+
+  &__post-title {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 30px;
+
+    @media(max-width: $phone) {
+      font-size: 16px;
+      line-height: 25px;
+    }
+  }
+
+  &__wrapper {
+    position: relative;
+    display: none;
+    margin-top: 30px;
+
+    @media(max-width: $phone) {
+      margin-top: 25px;
+    }
+
+    &--active {
+      display: block;
+    }
+  }
+
+  &__slider {
+    margin-top: 50px;
+    margin-bottom: 35px;
+
+    @media(max-width: $tablet) {
+      margin-right: -30px;
+      margin-left: -30px;
+      padding-right: 30px;
+      padding-left: 30px;
+    }
+    @media(max-width: $phone) {
+      margin-top: 30px;
+      margin-right: -15px;
+      margin-bottom: 25px;
+      margin-left: -15px;
+      padding-right: 15px;
+      padding-left: 15px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    grid-template-columns: repeat(4, 1fr);
+    box-sizing: border-box;
+    counter-reset: lvl;
+  }
+
+  &__item {
+    position: relative;
+    display: grid;
+    margin: 0;
+    padding: 0;
+    padding-top: 60px;
+    padding-right: 15px;
+    grid-auto-rows: min-content;
+    grid-row-gap: 15px;
+    counter-increment: lvl;
+
+    &:before {
+      position: absolute;
+      top: 19px;
+      right: 0;
+      width: 100%;
+      height: 1px;
+      background-color: $black;
+      content: '';
+    }
+
+    &:after {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      width: 40px;
+      height: 40px;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 30px;
+      color: $white;
+      background-color: $black;
+      content: counter(lvl);
+    }
+
+    &:last-of-type {
+
+      &::before {
+        content: unset;
+      }
+    }
+  }
+
+  &__item-title {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+  }
+
+  &__phone {
+    text-decoration: none;
+    color: $black;
+  }
+
+  &__text {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+  }
+
+  &__link {
+    text-decoration: none;
+    color: $blue;
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__description {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+    color: $grey-3;
+  }
+
+  &__social-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    column-gap: 20px;
+    row-gap: 10px;
+  }
+
+  &__social-item {
+    margin: 0;
+    padding: 0;
+  }
+
+  &__social-link {
+    display: grid;
+    align-items: center;
+    text-decoration: none;
+    color: $black;
+    grid-auto-flow: column;
+    grid-column-gap: 10px;
+
+    svg {
+      transition: fill 0.3s;
+      fill: $grey-3;
+    }
+
+    &--phone {
+      @media(max-width: $tablet) {
+
+        svg {
+          fill: #43d854;
+        }
+      }
+
+      &:hover {
+        @media(min-width: $desktop-only) {
+
+          svg {
+            fill: #43d854;
+          }
+        }
+      }
+    }
+
+    &--mail {
+      @media(max-width: $tablet) {
+
+        svg {
+          fill: #fcc740;
+        }
+      }
+
+      &:hover {
+        @media(min-width: $desktop-only) {
+
+          svg {
+            fill: #fcc740;
+          }
+        }
+      }
+    }
+
+    &--whatsapp {
+      @media(max-width: $tablet) {
+
+        svg {
+          fill: #25d366;
+        }
+      }
+
+      &:hover {
+        @media(min-width: $desktop-only) {
+
+          svg {
+            fill: #25d366;
+          }
+        }
+      }
+    }
+
+    &--telegram {
+      @media(max-width: $tablet) {
+
+        svg {
+          fill: #36ade1;
+        }
+      }
+
+      &:hover {
+        @media(min-width: $desktop-only) {
+
+          svg {
+            fill: #36ade1;
+          }
+        }
+      }
+    }
+
+    &--viber {
+      @media(max-width: $tablet) {
+
+        svg {
+          fill: #7f4da0;
+        }
+      }
+
+      &:hover {
+        @media(min-width: $desktop-only) {
+
+          svg {
+            fill: #7f4da0;
+          }
+        }
+      }
+    }
+  }
+
+  &__button {
+    @media(max-width: $phone) {
+      width: 100%;
+    }
+  }
+
+  &__footer {
+    margin-top: 60px;
+    padding-top: 45px;
+    border-top: 1px solid $grey;
+
+    @media(max-width: $phone) {
+      margin-top: 25px;
+      padding-top: 20px;
+    }
+  }
+
+  &__footer-inner {
+    display: grid;
+    align-items: flex-start;
+    margin-top: 50px;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    grid-column-gap: 30px;
+    grid-row-gap: 30px;
+
+    @media(max-width: $phone) {
+      margin-top: 30px;
+      grid-row-gap: 25px;
+    }
+  }
+}

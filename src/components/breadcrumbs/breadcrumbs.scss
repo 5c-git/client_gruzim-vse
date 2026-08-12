@@ -1,0 +1,76 @@
+@import 'src/utils/utils.scss';
+
+.breadcrumbs {
+  margin-top: 40px;
+  margin-bottom: 40px;
+
+  @media(max-width: $phone) {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid $white;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    list-style: none;
+
+    @media(max-width: $phone) {
+      font-size: 12px;
+      line-height: 15px;
+    }
+  }
+
+  &__item {
+    position: relative;
+    margin: 0;
+    margin-right: 23px;
+    padding: 0;
+    white-space: nowrap;
+
+    @media(max-width: $phone) {
+      margin-right: 15px;
+    }
+
+    &:before {
+      position: absolute;
+      top: 0;
+      right: -14px;
+      font-size: inherit;
+      line-height: inherit;
+      color: $black;
+      content: '/';
+
+      @media(max-width: $phone) {
+        right: -10px;
+      }
+    }
+
+    &:last-of-type {
+      color: $grey-3;
+      overflow: hidden;
+      text-overflow: ellipsis;
+
+      &:before {
+        display: none;
+      }
+    }
+
+    a {
+      text-decoration: none;
+      color: $black;
+      transition: color 0.3s;
+
+      &:hover {
+        @media(min-width: $desktop-only) {
+          color: $beige;
+        }
+      }
+    }
+  }
+}

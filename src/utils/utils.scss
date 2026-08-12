@@ -1,0 +1,34 @@
+/* stylelint-disable */
+@mixin zero {
+  padding: 0;
+  margin: 0;
+}
+
+$main-font: 'Inter';
+$title-font: 'Yanone Kaffeesatz';
+
+$white: #ffffff;
+$white-2: #fafafa;
+
+$grey: #ebebeb;
+$grey-2: #cdcdcd;
+$grey-3: #bbbbbb;
+
+$red: #df2222;
+
+$blue: #1791e9;
+
+$beige: #dbc58c;
+
+$black: #323232;
+$black-2: #202020;
+
+$disabled: #b7b7b7;
+
+$desktop: 1169px;
+$tablet: 991px;
+$desktop-only: $tablet + 1;
+$phone: 767px;
+/* stylelint-enable */
+
+//fonts settings

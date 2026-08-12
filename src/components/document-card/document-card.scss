@@ -1,0 +1,95 @@
+@import 'src/utils/utils.scss';
+
+.document-card {
+  position: relative;
+  display: flex;
+  max-width: 350px;
+  height: 100%;
+  min-height: 400px;
+  flex-direction: column;
+  margin: 0 auto;
+  border: 1px solid $grey;
+  background-color: $white-2;
+  transition: border-color 0.3s;
+
+  @media(max-width: $phone) {
+  }
+
+  &__banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 38px;
+    padding-right: 38px;
+    padding-bottom: 38px;
+    padding-left: 38px;
+    flex-grow: 1;
+
+    @media(max-width: $phone) {
+      padding-top: 30px;
+      padding-right: 15px;
+      padding-bottom: 30px;
+      padding-left: 15px;
+    }
+  }
+
+  &__inner {
+    width: 167px;
+    height: 225px;
+    padding-top: 19px;
+    padding-right: 19px;
+    padding-bottom: 19px;
+    padding-left: 19px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: $white;
+    background-image: url('../assets/images/document-border-vertical.png');
+
+    &--horizontal {
+      width: 225px;
+      height: 167px;
+      background-image: url('../assets/images/document-border-horizontal.png');
+    }
+  }
+
+  &__link {
+    text-decoration: none;
+    cursor: zoom-in;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    max-width: 190px;
+    height: 100%;
+    max-height: 190px;
+    object-fit: cover;
+  }
+
+  &__who {
+    display: flex;
+    height: 95px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+
+    @media(max-width: $phone) {
+      height: unset;
+      padding-top: 0;
+      padding-right: 15px;
+      padding-bottom: 30px;
+      padding-left: 15px;
+    }
+  }
+
+  &__logo {
+    display: block;
+    max-width: 225px;
+    height: auto;
+    max-height: 75px;
+  }
+}

@@ -1,0 +1,236 @@
+@import 'src/utils/utils.scss';
+
+.footer {
+  padding-top: 25px;
+  color: $white;
+  background-color: $black-2;
+
+  @media(max-width: $phone) {
+    padding-top: 15px;
+  }
+
+  &__block {
+    display: grid;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 30px;
+
+    @media(max-width: $phone) {
+      padding-top: 15px;
+      padding-bottom: 20px;
+      grid-template-columns: 1fr;
+      grid-row-gap: 20px;
+    }
+
+    &:not(:first-of-type) {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    &:nth-child(2) {
+      align-items: flex-start;
+
+      .footer__list:not(:first-of-type) {
+        @media(max-width: $phone) {
+          padding-top: 15px;
+          border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+      }
+    }
+
+    &--post {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+
+      @media(max-width: $phone) {
+        padding: 0;
+        grid-gap: 0;
+      }
+
+      p {
+        margin: 0;
+        padding: 0;
+
+        @media(max-width: $phone) {
+          padding-top: 15px;
+          padding-bottom: 15px;
+        }
+      }
+    }
+  }
+
+  &__logo {
+    display: block;
+    width: 196px;
+    height: 61px;
+    text-decoration: none;
+
+    @media(max-width: $phone) {
+      width: 128px;
+      height: 40px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__contacts {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    list-style: none;
+    grid-template-columns: 1fr;
+    grid-row-gap: 10px;
+    grid-column: 2 / -1;
+
+    @media(max-width: $phone) {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 25px;
+      grid-column: initial;
+      grid-row-gap: 5px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+    list-style: none;
+    grid-template-columns: 1fr;
+    grid-row-gap: 10px;
+
+    @media(max-width: $phone) {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 25px;
+      grid-row-gap: 5px;
+    }
+
+    &--nav {
+      @media(max-width: $phone) {
+        display: none;
+      }
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__link {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    font-family: $main-font;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    text-decoration: none;
+    color: $white;
+    background-color: transparent;
+    cursor: pointer;
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+        text-decoration: underline;
+      }
+    }
+
+    address {
+      font-style: normal;
+    }
+  }
+
+  &__link-description {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    opacity: 0.3;
+  }
+
+  &__social-list {
+    display: inline-grid;
+    margin: 0;
+    margin-top: 20px;
+    padding: 0;
+    list-style: none;
+    grid-auto-flow: column;
+    grid-column-gap: 15px;
+
+    @media(max-width: $phone) {
+      margin-top: 10px;
+    }
+  }
+
+  &__social-item {
+    margin: 0;
+    padding: 0;
+  }
+
+  &__social-link {
+    display: flex;
+    color: $white;
+    transition: color 0.3s;
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+        color: $beige;
+      }
+    }
+
+    svg {
+      fill: currentColor;
+    }
+  }
+
+  &__5corners {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0;
+    text-decoration: none;
+    color: $white;
+    transition: opacity 0.3s;
+    grid-column: 3 / -1;
+
+    @media(max-width: $phone) {
+      justify-content: space-between;
+      margin-right: -15px;
+      margin-left: -15px;
+      padding-right: 15px;
+      padding-left: 15px;
+      color: $black;
+      background-color: $beige;
+      grid-column: initial;
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+        opacity: 0.6;
+      }
+    }
+
+    svg {
+      margin-left: 5px;
+      fill: currentColor;
+    }
+  }
+}

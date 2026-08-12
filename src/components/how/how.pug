@@ -1,0 +1,126 @@
+section.how
+  div.container
+    div.how__header
+      button(type='button').how__title-button.how__title-button--active
+        span.how__title-text.how__title-text--desktop Физическим лицам
+        span.how__title-text.how__title-text--mobile Физ. лицам
+      button(type='button').how__title-button
+        span.how__title-text.how__title-text--desktop Юридическим лицам
+        span.how__title-text.how__title-text--mobile Юр. лицам
+
+  div.how__wrapper.how__wrapper--active
+    +discount({})
+
+    div.container
+      div.how__content
+        p.how__post-title Как мы работаем:
+        div.swiper-container.how__slider
+
+          ul.swiper-wrapper.how__list
+
+            li.swiper-slide.how__item
+              p.how__item-title Оставляете заявку -1
+              a(href="tel:+74957641634").how__phone +7 (495) 764-16-34 
+              p.how__text Написать в мессенджер:
+
+              ul.how__social-list
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--max
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-max")
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--whatsapp
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-whatsapp")
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--telegram
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-telegram")
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--viber
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-viber")
+
+            li.swiper-slide.how__item
+              p.how__item-title Обсуждаем задачи - 1
+              p.how__text Созваниваемся, обсуждаем работы, стоимость и сроки.
+              a(href="#").how__link Какая-то ссылка
+
+            li.swiper-slide.how__item
+              p.how__item-title Выполняем работу - 1
+              p.how__text В оговоренные сроки и без опозданий.
+              p.how__description Менеджер всегда на связи и сопровождает вас на протяжении всего заказа.
+
+            li.swiper-slide.how__item
+              p.how__item-title Оплачиваете по факту - 1
+              p.how__text Наличными, банковской картой или переводом, безналичным расчетом.
+                
+        a(href='#form').how__button.button Онлайн заявка
+    
+  div.how__wrapper
+    div.container
+      div.how__content
+        p.how__post-title Как мы работаем:
+        div.swiper-container.how__slider
+          ul.swiper-wrapper.how__list
+            li.swiper-slide.how__item
+              p.how__item-title Оставляете заявку - 2
+              a(href="tel:+74957641634").how__phone +7 (495) 764-16-34 
+              p.how__text Написать в мессенджер:
+
+              ul.how__social-list
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--max
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-max")
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--whatsapp
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-whatsapp")
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--telegram
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-telegram")
+
+                li.how__social-item
+                  a(href="#" target='_blank' rel='noopener noreferrer').how__social-link.how__social-link--viber
+                    svg(width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg")
+                      use(href="#icon-viber")
+
+            li.swiper-slide.how__item
+              p.how__item-title Обсуждаем задачи - 2
+              p.how__text Созваниваемся, обсуждаем работы, стоимость и сроки.
+
+            li.swiper-slide.how__item
+              p.how__item-title Выполняем работу - 2
+              p.how__text В оговоренные сроки и без опозданий.
+              p.how__description Менеджер всегда на связи и сопровождает вас на протяжении всего заказа.
+
+            li.swiper-slide.how__item
+              p.how__item-title Оплачиваете по факту -2
+              p.how__text Наличными, банковской картой или переводом, безналичным расчетом.
+              a(href="#").how__link Какая-то ссылка
+              
+        a(href='#form').how__button.button Онлайн заявка
+
+      div.how__footer
+        p.how__post-title Каждому клиенту:
+        div.how__footer-inner
+          +how-card({
+            src: './assets/images/how-card-1.svg',
+            title: 'Индивидуальный менеджер',
+            text: 'сопровождает вас на всем протяжении работы с нашей компанией.',
+          })
+          +how-card({
+            src: './assets/images/how-card-2.svg',
+            title: 'Индивидуальная система скидок',
+            text: 'система скидок и бонусов обсуждается с каждым клиентом индивидуально.',
+            })
+          button(type='button').how__button.button.js-offer Получить коммерческое предложение

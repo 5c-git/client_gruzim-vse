@@ -1,0 +1,46 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/breadcrumbs/breadcrumbs
+
+  div.container
+    +title({
+      title: 'О компании',
+    })
+
+  +content({
+    column: true,
+    banner: true,
+  })
+    +post-title({
+      about: true,
+    })
+    +article({})
+  include ../components/advantages/advantages
+  include ../components/statistics/statistics
+  include ../components/reviews/reviews
+  +content({
+    form: true,
+  })
+    +recall({
+      talk: true,
+      title: 'Обсудим ваши задачи?',
+      id: 'talk-1',
+    })
+  +content({
+    grid: true,
+    title: 'Может заинтересовать',
+  })
+    +service-card({
+      src: './assets/images/interesting-1.jpg',
+      text: 'Как мы работаем',
+    })
+    +service-card({
+      src: './assets/images/interesting-2.jpg',
+      text: 'Вакансии',
+    })
+    +service-card({
+      src: './assets/images/interesting-3.jpg',
+      text: 'Контакты',
+    })

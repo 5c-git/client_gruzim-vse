@@ -1,0 +1,69 @@
+extends ../templates/default
+
+block main
+  include ../components/header-padding/header-padding
+  include ../components/promo-main/promo-main
+  +content({
+    main: true,
+    title: 'Услуги',
+    button: 'Все услуги',
+  })
+    +service-card({
+      src: './assets/images/service-1.jpg',
+      text: 'Стандартные работы',
+    })
+    +service-card({
+      src: './assets/images/service-2.jpg',
+      text: 'Грузчики на склад/производство',
+    })
+    +service-card({
+      src: './assets/images/test-3.jpg',
+      text: 'Разгрузка машин/контейнеров',
+    })
+    +service-card({
+      text: 'Такелажные работы',
+    })
+    +service-card({
+      src: './assets/images/service-5.jpg',
+      text: 'Квартирный переезд',
+    })
+    +service-card({
+      src: './assets/images/service-2.jpg',
+      text: 'Грузчики на мероприятия (выставки / концерты)',
+    })
+    +service-card({
+      src: './assets/images/service-3.jpg',
+      text: 'Деликатные грузчики (стекло/хрупкие конструкции)',
+    })
+    +service-card({
+      src: './assets/images/service-1.jpg',
+      text: 'Услуги разнорабочих',
+    })
+    +service-card({
+      src: './assets/images/service-4.jpg',
+      text: 'Вывоз строительного мусора',
+    })
+    +service-card({
+      src: './assets/images/service-5.jpg',
+      text: 'Стройматериалы',
+    })
+    +service-card({
+      src: './assets/images/service-2.jpg',
+      text: 'Упаковка',
+    })
+    +service-card({
+      src: './assets/images/service-3.jpg',
+      text: 'Авто-транспорт',
+    })
+  include ../components/how/how
+  include ../components/advantages/advantages
+  include ../components/statistics/statistics
+  include ../components/reviews/reviews
+  +content({
+    form: true,
+  })
+    +recall({
+      talk: true,
+      title: 'Обсудим ваши задачи?',
+      id: 'talk-1',
+    })

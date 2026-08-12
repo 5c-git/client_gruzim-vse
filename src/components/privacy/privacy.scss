@@ -1,0 +1,142 @@
+@import 'src/utils/utils.scss';
+
+.privacy {
+
+  p {
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+
+    @media(max-width: $phone) {
+      padding-left: 25px;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+  }
+
+  a {
+    text-decoration: none;
+    color: $blue;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: lvl1;
+
+    li {
+      position: relative;
+      margin: 0;
+      margin-top: 40px;
+      padding: 0;
+      padding-left: 45px;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 35px;
+      counter-increment: lvl1;
+
+      @media(max-width: $phone) {
+        padding-left: 0;
+        font-size: 18px;
+        line-height: 24px;
+      }
+
+      &:last-of-type {
+        margin-bottom: 0;
+      }
+
+      &:before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        content: counter(lvl1) '.';
+      }
+
+      p {
+        margin: 0;
+        padding: 0;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 35px;
+
+        @media(max-width: $phone) {
+          padding-left: 30px;
+          font-size: 18px;
+          line-height: 24px;
+        }
+      }
+
+      ol {
+        margin-top: 20px;
+        counter-reset: lvl2;
+
+        li {
+          margin-top: 0;
+          margin-bottom: 15px;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 25px;
+          counter-increment: lvl2;
+
+          @media(max-width: $phone) {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            font-size: 14px;
+            line-height: 20px;
+          }
+
+          &:before {
+            content: counter(lvl1) '.' counter(lvl2) '.';
+          }
+        }
+      }
+    }
+  }
+
+  ul {
+    margin: 0;
+    margin-top: 15px;
+    padding: 0;
+    list-style: none;
+
+    li {
+      position: relative;
+      margin: 0;
+      margin-bottom: 40px;
+      padding: 0;
+      padding-left: 30px;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 25px;
+      counter-increment: unset !important;
+
+      @media(max-width: $phone) {
+        margin-bottom: 15px;
+        padding-left: 25px;
+        font-size: 14px;
+        line-height: 20px;
+      }
+
+      &:before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        content: '—' !important;
+      }
+    }
+  }
+
+  &__wrapper {
+    max-width: 730px;
+  }
+}

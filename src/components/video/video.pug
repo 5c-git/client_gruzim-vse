@@ -1,0 +1,14 @@
+mixin video(props)
+  div.video
+    div.video__wrapper
+      a.video__link(href="https://youtu.be/" + props.link)
+        picture
+          source(srcset="https://i.ytimg.com/vi_webp/" + props.link + "/maxresdefault.webp" type="image/webp")
+          img.video__media(src="https://i.ytimg.com/vi/" + props.link + "/maxresdefault.jpg" alt=props.alt)
+      button.video__button(type="button" aria-label="Запустить видео")
+        svg.video__button-shape(width="86" height="61" viewBox="0 0 86 61" xmlns="http://www.w3.org/2000/svg")
+          use(href='#icon-button-shape')
+        svg.video__button-play(width="23" height="28" viewBox="0 0 23 28" xmlns="http://www.w3.org/2000/svg")
+          use(xlink:href='#icon-button-play')
+    if(props.text)
+      p.video__text=props.text

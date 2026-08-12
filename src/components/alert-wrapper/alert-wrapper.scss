@@ -1,0 +1,8 @@
+@import 'src/utils/utils.scss';
+
+.alert-wrapper {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: 15;
+}

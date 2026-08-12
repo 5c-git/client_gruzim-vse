@@ -1,0 +1,13 @@
+mixin arrow(props)
+  div.arrow
+    if props.back
+      a(href="#").arrow__link.arrow__link--back
+        svg(width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg")
+          use(href='#icon-arrow__left')
+        span=props.text
+
+    else if props.all 
+      a(href="#").arrow__link.arrow__link--all
+        svg(width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg")
+          use(href='#icon-arrow__right')
+        span=props.text
