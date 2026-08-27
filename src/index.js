@@ -42,6 +42,7 @@ import './components/validator/validator.js'
 import './components/widget/widget.js'
 import './components/up/up.js'
 import './components/button/button.js'
+import './components/checkbox/checkbox.js'
 // Core components
 
 // наработанный полезный функционал(необязательный для каждого проекта)

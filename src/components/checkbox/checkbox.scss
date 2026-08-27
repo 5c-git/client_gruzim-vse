@@ -1,0 +1,185 @@
+@import 'src/utils/utils.scss';
+
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+
+  input[type='checkbox'] {
+
+    &:checked {
+
+      & + .checkbox__box {
+        background-color: currentColor;
+        border-color: currentColor;
+
+        &:before {
+          position: absolute;
+          top: 3px;
+          left: 7px;
+          width: 7px;
+          height: 12px;
+          border-right: 2px solid #ffffff;
+          border-bottom: 2px solid #ffffff;
+          transform: rotate(45deg);
+          content: '';
+
+          @media(max-width: $phone) {
+            top: 2px;
+            left: 6px;
+            width: 6px;
+            height: 11px;
+          }
+        }
+      }
+    }
+  }
+
+  input[type='radio'] {
+
+    &:checked {
+
+      & + .checkbox__box {
+
+        &:before {
+          border: 5px solid #ffffff;
+          background-color: currentColor;
+
+          @media(max-width: $phone) {
+            border-width: 4px;
+          }
+        }
+      }
+    }
+
+
+    & + .checkbox__box {
+      border-radius: 50%;
+
+      &:before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 1px solid $white;
+        border-radius: 50%;
+        background-color: $white;
+        will-change: border-width;
+        content: '';
+      }
+    }
+  }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: auto;
+    transition: opacity 0.3s;
+    gap: 10px;
+    cursor: pointer;
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+
+        &:has(input) {
+
+          .checkbox__box {
+            border-color: $grey;
+          }
+        }
+      }
+    }
+
+    &:has(.validator__input--error) {
+
+      .checkbox__box {
+        border-color: $red !important;
+      }
+    }
+
+    &:has(:checked) {
+
+      .checkbox {
+
+        &__box {
+          color: $beige;
+        }
+      }
+    }
+
+    &:has(:disabled) {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+  }
+
+  &__box {
+    position: relative;
+    display: block;
+    width: 24px;
+    height: 24px;
+    margin-bottom: auto;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    color: $grey;
+    background-color: $white;
+    transition:
+      background-color 0.3s,
+      border 0.3s;
+    flex-shrink: 0;
+    order: -1;
+
+    @media(max-width: $phone) {
+      width: 20px;
+      height: 20px;
+    }
+
+    &:before {
+      transition: border 0.3s;
+    }
+  }
+
+  &__body {
+    display: flex;
+    gap: 5px;
+  }
+
+  &__icon {
+    display: flex;
+    flex-shrink: 0;
+
+    svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      fill: currentColor;
+    }
+  }
+
+  a {
+    text-decoration: none;
+    color: $blue;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  // &__footer {
+  //   display: flex;
+  //   padding-top: 5px;
+  //   padding-bottom: 10px;
+  //   padding-left: 34px;
+
+  //   @media(max-width: $phone) {
+  //     padding-left: 30px;
+  //   }
+  // }
+
+  // &__link {
+  //   @include link;
+  // }
+}

@@ -6,7 +6,7 @@ import { getFormMessage, setTextareaAutoHeight } from '../form/form';
 import { summonPopUp, removePopUp } from '../popUp/popUp';
 import findVideos from '../video/video';
 import { summonAlert, removeAlert } from '../alert/alert';
-import getFocusOnInput from '../recall/recall';
+import '../recall/recall';
 
 window.Corners5ProjectLayout = {
   getFormMessage,
@@ -16,7 +16,6 @@ window.Corners5ProjectLayout = {
   findVideos,
   summonAlert,
   removeAlert,
-  getFocusOnInput,
   validation: {
     validateForm,
     maskNumber,

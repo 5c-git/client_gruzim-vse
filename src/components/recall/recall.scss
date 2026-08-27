@@ -1,5 +1,10 @@
 @import 'src/utils/utils.scss';
 
+@mixin label-raised {
+  top: 0;
+  font-size: 12px;
+}
+
 .recall {
 
   &__header {
@@ -115,6 +120,25 @@
 
   &__field {
     position: relative;
+
+    // Лейбл уезжает наверх, когда поле в фокусе или когда в нём что-то есть.
+    // Второе — через :placeholder-shown, поэтому в разметке у полей стоит
+    // placeholder=' ': без непустого placeholder псевдокласс не сработает.
+
+    &:focus-within {
+
+      .recall__label {
+        @include label-raised;
+      }
+    }
+
+    &:has(.recall__input:not(:placeholder-shown)),
+    &:has(.recall__textarea:not(:placeholder-shown)) {
+
+      .recall__label {
+        @include label-raised;
+      }
+    }
 
     &--wide {
       grid-column-start: 1;
@@ -238,12 +262,6 @@
     color: $grey-3;
     transition: all 0.3s;
     pointer-events: none;
-
-    &--focused {
-      top: 0;
-      font-size: 12px;
-      // line-height: 10px;
-    }
   }
 
   &__file {

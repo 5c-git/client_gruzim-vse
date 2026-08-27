@@ -17,8 +17,6 @@ const fileTemplate = `
 `;
 
 window.addEventListener('load', () => {
-  window.Corners5ProjectLayout.getFocusOnInput('.recall');
-
   if (talk) {
     window.Corners5ProjectLayout.validation.validateForm(`#${talk.id}`);
     window.Corners5ProjectLayout.validation.initFileLoadInput(`#${talk.id}`, fileTemplate);
@@ -74,7 +72,6 @@ document.querySelectorAll('.js-order').forEach((btn) => {
     window.Corners5ProjectLayout.summonPopUp('#modal--order', true);
     const validatedForm = window.Corners5ProjectLayout.validation.validateForm('#order-2');
     window.Corners5ProjectLayout.validation.maskPhone('#order-2', '.recall__input--phone');
-    window.Corners5ProjectLayout.getFocusOnInput('#order-2');
 
     const form = document.querySelector('#order-2');
     form.addEventListener('bouncerFormValid', () => {
@@ -89,7 +86,6 @@ document.querySelectorAll('.js-offer').forEach((btn) => {
   btn.addEventListener('click', () => {
     window.Corners5ProjectLayout.summonPopUp('#modal--offer', true);
     const validatedForm = window.Corners5ProjectLayout.validation.validateForm('#offer-2');
-    window.Corners5ProjectLayout.getFocusOnInput('#offer-2');
 
     const form = document.querySelector('#offer-2');
     form.addEventListener('bouncerFormValid', () => {
@@ -104,7 +100,6 @@ document.querySelectorAll('.js-director').forEach((btn) => {
   btn.addEventListener('click', () => {
     window.Corners5ProjectLayout.summonPopUp('#modal--director', true);
     const validatedForm = window.Corners5ProjectLayout.validation.validateForm('#director-2');
-    window.Corners5ProjectLayout.getFocusOnInput('#director-2');
 
     const form = document.querySelector('#director-2');
     form.addEventListener('bouncerFormValid', () => {

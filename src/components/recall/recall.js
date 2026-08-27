@@ -2,23 +2,8 @@ import './recall.scss';
 import flatpickr from 'flatpickr';
 import { Russian } from 'flatpickr/dist/l10n/ru';
 
-// Логика для интерактивного label когда input, textarea в фокусе или не пустные.
-const getFocusOnInput = (form) => {
-  const recall = document.querySelector(form);
-  if (recall) {
-    recall.querySelectorAll('input, textarea').forEach((el) => {
-      el.addEventListener('focusin', () => {
-        el.parentElement.querySelector('label').classList.add('recall__label--focused');
-      });
-
-      el.addEventListener('focusout', () => {
-        if (!el.value) {
-          el.parentElement.querySelector('label').classList.remove('recall__label--focused');
-        }
-      });
-    });
-  }
-};
+// Логика подъёма label над заполненным полем живёт в recall.scss
+// (:focus-within + :placeholder-shown). JS для этого больше не нужен.
 
 const datepicker = document.querySelector('.recall__input--date');
 
@@ -39,13 +24,6 @@ if (datepicker) {
     dateFormat: 'd.m.Y',
     disableMobile: true,
     allowInput: true,
-    onChange: () => {
-      if (!datepicker.value) {
-        datepicker.parentElement.querySelector('label').classList.remove('recall__label--focused');
-      } else {
-        datepicker.parentElement.querySelector('label').classList.add('recall__label--focused');
-      }
-    },
   });
 
   picker.calendarContainer.append(datepickerFooter);
@@ -76,13 +54,6 @@ if (timepicker) {
     time_24hr: true,
     disableMobile: true,
     allowInput: true,
-    onChange: () => {
-      if (!timepicker.value) {
-        timepicker.parentElement.querySelector('label').classList.remove('recall__label--focused');
-      } else {
-        timepicker.parentElement.querySelector('label').classList.add('recall__label--focused');
-      }
-    },
   });
 
   picker.calendarContainer.append(timepickerFooter);
@@ -91,5 +62,3 @@ if (timepicker) {
     picker.clear();
   });
 }
-
-export default getFocusOnInput;

@@ -178,46 +178,47 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_widget_widget_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(77);
 /* harmony import */ var _components_up_up_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(80);
 /* harmony import */ var _components_button_button_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(83);
-/* harmony import */ var _components_video_video_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(56);
-/* harmony import */ var _components_accordion_accordion_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(86);
-/* harmony import */ var _components_swiper_swiper_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(89);
-/* harmony import */ var _components_modal_modal_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(92);
-/* harmony import */ var _components_header_header_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(95);
-/* harmony import */ var _components_footer_footer_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(98);
-/* harmony import */ var _components_breadcrumbs_breadcrumbs_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(101);
-/* harmony import */ var _components_title_title_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(104);
-/* harmony import */ var _components_alert_alert_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(59);
-/* harmony import */ var _components_alert_wrapper_alert_wrapper_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(107);
-/* harmony import */ var _components_map_map_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(110);
-/* harmony import */ var _components_header_padding_header_padding_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(113);
-/* harmony import */ var _components_social_link_social_link_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(116);
-/* harmony import */ var _components_promo_main_promo_main_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(119);
-/* harmony import */ var _components_post_title_post_title_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(213);
-/* harmony import */ var _components_content_content_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(216);
-/* harmony import */ var _components_how_how_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(219);
-/* harmony import */ var _components_advantages_advantages_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(222);
-/* harmony import */ var _components_statistics_statistics_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(225);
-/* harmony import */ var _components_reviews_reviews_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(228);
-/* harmony import */ var _components_recall_recall_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(62);
-/* harmony import */ var _components_seo_seo_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(231);
-/* harmony import */ var _components_article_article_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(234);
-/* harmony import */ var _components_arrow_arrow_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(237);
-/* harmony import */ var _components_questions_questions_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(240);
-/* harmony import */ var _components_vacancies_vacancies_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(243);
-/* harmony import */ var _components_error_error_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(246);
-/* harmony import */ var _components_privacy_privacy_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(249);
-/* harmony import */ var _components_contacts_contacts_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(252);
-/* harmony import */ var _components_directions_directions_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(255);
-/* harmony import */ var _components_copy_copy_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(258);
-/* harmony import */ var _components_orders_orders_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(261);
-/* harmony import */ var _components_discount_discount_js__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(264);
-/* harmony import */ var _components_checkout_checkout_js__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(267);
-/* harmony import */ var _components_flatpickr_calendar_flatpickr_calendar_js__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(270);
-/* harmony import */ var _components_service_card_service_card_js__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(273);
-/* harmony import */ var _components_transport_card_transport_card_js__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(276);
-/* harmony import */ var _components_document_card_document_card_js__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(279);
-/* harmony import */ var _components_how_card_how_card_js__WEBPACK_IMPORTED_MODULE_52__ = __webpack_require__(282);
-/* harmony import */ var _components_order_card_order_card_js__WEBPACK_IMPORTED_MODULE_53__ = __webpack_require__(285);
+/* harmony import */ var _components_checkbox_checkbox_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(86);
+/* harmony import */ var _components_video_video_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(56);
+/* harmony import */ var _components_accordion_accordion_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(89);
+/* harmony import */ var _components_swiper_swiper_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(92);
+/* harmony import */ var _components_modal_modal_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(95);
+/* harmony import */ var _components_header_header_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(98);
+/* harmony import */ var _components_footer_footer_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(101);
+/* harmony import */ var _components_breadcrumbs_breadcrumbs_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(104);
+/* harmony import */ var _components_title_title_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(107);
+/* harmony import */ var _components_alert_alert_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(59);
+/* harmony import */ var _components_alert_wrapper_alert_wrapper_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(110);
+/* harmony import */ var _components_map_map_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(113);
+/* harmony import */ var _components_header_padding_header_padding_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(116);
+/* harmony import */ var _components_social_link_social_link_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(119);
+/* harmony import */ var _components_promo_main_promo_main_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(122);
+/* harmony import */ var _components_post_title_post_title_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(216);
+/* harmony import */ var _components_content_content_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(219);
+/* harmony import */ var _components_how_how_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(222);
+/* harmony import */ var _components_advantages_advantages_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(225);
+/* harmony import */ var _components_statistics_statistics_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(228);
+/* harmony import */ var _components_reviews_reviews_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(231);
+/* harmony import */ var _components_recall_recall_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(62);
+/* harmony import */ var _components_seo_seo_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(234);
+/* harmony import */ var _components_article_article_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(237);
+/* harmony import */ var _components_arrow_arrow_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(240);
+/* harmony import */ var _components_questions_questions_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(243);
+/* harmony import */ var _components_vacancies_vacancies_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(246);
+/* harmony import */ var _components_error_error_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(249);
+/* harmony import */ var _components_privacy_privacy_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(252);
+/* harmony import */ var _components_contacts_contacts_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(255);
+/* harmony import */ var _components_directions_directions_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(258);
+/* harmony import */ var _components_copy_copy_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(261);
+/* harmony import */ var _components_orders_orders_js__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(264);
+/* harmony import */ var _components_discount_discount_js__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(267);
+/* harmony import */ var _components_checkout_checkout_js__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(270);
+/* harmony import */ var _components_flatpickr_calendar_flatpickr_calendar_js__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(273);
+/* harmony import */ var _components_service_card_service_card_js__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(276);
+/* harmony import */ var _components_transport_card_transport_card_js__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(279);
+/* harmony import */ var _components_document_card_document_card_js__WEBPACK_IMPORTED_MODULE_52__ = __webpack_require__(282);
+/* harmony import */ var _components_how_card_how_card_js__WEBPACK_IMPORTED_MODULE_53__ = __webpack_require__(285);
+/* harmony import */ var _components_order_card_order_card_js__WEBPACK_IMPORTED_MODULE_54__ = __webpack_require__(288);
 // SvgSprite compiler
 function requireAll(r) { r.keys().forEach(r); }
 requireAll(__webpack_require__(1));
@@ -254,6 +255,7 @@ window.addEventListener('resize', () => {
 
 // обязательный функционал для каждого проекта
 // Core components
+
 
 
 
@@ -921,7 +923,6 @@ window.Corners5ProjectLayout = {
   findVideos: _video_video__WEBPACK_IMPORTED_MODULE_3__["default"],
   summonAlert: _alert_alert__WEBPACK_IMPORTED_MODULE_4__["summonAlert"],
   removeAlert: _alert_alert__WEBPACK_IMPORTED_MODULE_4__["removeAlert"],
-  getFocusOnInput: _recall_recall__WEBPACK_IMPORTED_MODULE_5__["default"],
   validation: {
     validateForm: _validator_validator__WEBPACK_IMPORTED_MODULE_0__["validateForm"],
     maskNumber: _validator_validator__WEBPACK_IMPORTED_MODULE_0__["maskNumber"],
@@ -1398,9 +1399,6 @@ const initFileLoadInput = (form, template) => {
     filesContainer.innerHTML = template;
     loadedFilesContainer.innerHTML = '';
     initFileLoadInput(`${form}`, template);
-    document.querySelectorAll('.recall__label--focused').forEach((label) => {
-      label.classList.remove('recall__label--focused');
-    });
   }, { once: true });
 
   cleaner.addEventListener('click', () => {
@@ -1982,23 +1980,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-// Логика для интерактивного label когда input, textarea в фокусе или не пустные.
-const getFocusOnInput = (form) => {
-  const recall = document.querySelector(form);
-  if (recall) {
-    recall.querySelectorAll('input, textarea').forEach((el) => {
-      el.addEventListener('focusin', () => {
-        el.parentElement.querySelector('label').classList.add('recall__label--focused');
-      });
-
-      el.addEventListener('focusout', () => {
-        if (!el.value) {
-          el.parentElement.querySelector('label').classList.remove('recall__label--focused');
-        }
-      });
-    });
-  }
-};
+// Логика подъёма label над заполненным полем живёт в recall.scss
+// (:focus-within + :placeholder-shown). JS для этого больше не нужен.
 
 const datepicker = document.querySelector('.recall__input--date');
 
@@ -2019,13 +2002,6 @@ if (datepicker) {
     dateFormat: 'd.m.Y',
     disableMobile: true,
     allowInput: true,
-    onChange: () => {
-      if (!datepicker.value) {
-        datepicker.parentElement.querySelector('label').classList.remove('recall__label--focused');
-      } else {
-        datepicker.parentElement.querySelector('label').classList.add('recall__label--focused');
-      }
-    },
   });
 
   picker.calendarContainer.append(datepickerFooter);
@@ -2056,13 +2032,6 @@ if (timepicker) {
     time_24hr: true,
     disableMobile: true,
     allowInput: true,
-    onChange: () => {
-      if (!timepicker.value) {
-        timepicker.parentElement.querySelector('label').classList.remove('recall__label--focused');
-      } else {
-        timepicker.parentElement.querySelector('label').classList.add('recall__label--focused');
-      }
-    },
   });
 
   picker.calendarContainer.append(timepickerFooter);
@@ -2071,8 +2040,6 @@ if (timepicker) {
     picker.clear();
   });
 }
-
-/* harmony default export */ __webpack_exports__["default"] = (getFocusOnInput);
 
 
 /***/ }),
@@ -2371,33 +2338,9 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _accordion_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(87);
-/* harmony import */ var _accordion_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_accordion_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _checkbox_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(87);
+/* harmony import */ var _checkbox_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_checkbox_scss__WEBPACK_IMPORTED_MODULE_0__);
 
-
-const accordions = document.querySelectorAll('.accordion');
-if (accordions) {
-  accordions.forEach((accordion) => {
-    const button = accordion.querySelector('.accordion__title');
-    button.addEventListener('click', () => {
-      // Проверяем открыт ли блок, по которому кликнули.
-      if (button.parentElement.classList.contains('accordion--active')) {
-        button.parentElement.classList.remove('accordion--active');
-        button.nextElementSibling.style.maxHeight = '';
-      } else {
-        // Находим все открытые блоки чтобы скрыть их.
-        document.querySelectorAll('.accordion--active').forEach((item) => {
-          const activeAccordion = item;
-          activeAccordion.classList.remove('accordion--active');
-          activeAccordion.querySelector('.accordion__inner').style.maxHeight = '';
-        });
-
-        button.parentElement.classList.add('accordion--active');
-        button.nextElementSibling.style.maxHeight = `${button.nextElementSibling.firstElementChild.offsetHeight}px`;
-      }
-    });
-  });
-}
 
 
 /***/ }),
@@ -2436,9 +2379,33 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _swiper_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(90);
-/* harmony import */ var _swiper_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_swiper_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _accordion_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(90);
+/* harmony import */ var _accordion_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_accordion_scss__WEBPACK_IMPORTED_MODULE_0__);
 
+
+const accordions = document.querySelectorAll('.accordion');
+if (accordions) {
+  accordions.forEach((accordion) => {
+    const button = accordion.querySelector('.accordion__title');
+    button.addEventListener('click', () => {
+      // Проверяем открыт ли блок, по которому кликнули.
+      if (button.parentElement.classList.contains('accordion--active')) {
+        button.parentElement.classList.remove('accordion--active');
+        button.nextElementSibling.style.maxHeight = '';
+      } else {
+        // Находим все открытые блоки чтобы скрыть их.
+        document.querySelectorAll('.accordion--active').forEach((item) => {
+          const activeAccordion = item;
+          activeAccordion.classList.remove('accordion--active');
+          activeAccordion.querySelector('.accordion__inner').style.maxHeight = '';
+        });
+
+        button.parentElement.classList.add('accordion--active');
+        button.nextElementSibling.style.maxHeight = `${button.nextElementSibling.firstElementChild.offsetHeight}px`;
+      }
+    });
+  });
+}
 
 
 /***/ }),
@@ -2477,8 +2444,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _modal_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(93);
-/* harmony import */ var _modal_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_modal_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _swiper_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(93);
+/* harmony import */ var _swiper_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_swiper_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2518,7 +2485,48 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _header_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(96);
+/* harmony import */ var _modal_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(96);
+/* harmony import */ var _modal_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_modal_scss__WEBPACK_IMPORTED_MODULE_0__);
+
+
+
+/***/ }),
+/* 96 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var api = __webpack_require__(25);
+            var content = __webpack_require__(97);
+
+            content = content.__esModule ? content.default : content;
+
+            if (typeof content === 'string') {
+              content = [[module.i, content, '']];
+            }
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = api(content, options);
+
+
+
+module.exports = content.locals || {};
+
+/***/ }),
+/* 97 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+/* 98 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _header_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(99);
 /* harmony import */ var _header_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_header_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
@@ -2591,47 +2599,6 @@ if (header) {
 
 
 /***/ }),
-/* 96 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var api = __webpack_require__(25);
-            var content = __webpack_require__(97);
-
-            content = content.__esModule ? content.default : content;
-
-            if (typeof content === 'string') {
-              content = [[module.i, content, '']];
-            }
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = api(content, options);
-
-
-
-module.exports = content.locals || {};
-
-/***/ }),
-/* 97 */
-/***/ (function(module, exports, __webpack_require__) {
-
-// extracted by mini-css-extract-plugin
-
-/***/ }),
-/* 98 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _footer_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(99);
-/* harmony import */ var _footer_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_footer_scss__WEBPACK_IMPORTED_MODULE_0__);
-
-
-
-/***/ }),
 /* 99 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -2667,8 +2634,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _breadcrumbs_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(102);
-/* harmony import */ var _breadcrumbs_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_breadcrumbs_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _footer_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(102);
+/* harmony import */ var _footer_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_footer_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2708,8 +2675,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _title_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(105);
-/* harmony import */ var _title_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_title_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _breadcrumbs_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(105);
+/* harmony import */ var _breadcrumbs_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_breadcrumbs_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2749,8 +2716,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _alert_wrapper_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(108);
-/* harmony import */ var _alert_wrapper_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_alert_wrapper_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _title_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(108);
+/* harmony import */ var _title_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_title_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2790,8 +2757,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _map_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(111);
-/* harmony import */ var _map_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_map_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _alert_wrapper_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(111);
+/* harmony import */ var _alert_wrapper_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_alert_wrapper_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2831,8 +2798,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _header_padding_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(114);
-/* harmony import */ var _header_padding_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_header_padding_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _map_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(114);
+/* harmony import */ var _map_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_map_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2872,8 +2839,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _social_link_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(117);
-/* harmony import */ var _social_link_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_social_link_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _header_padding_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(117);
+/* harmony import */ var _header_padding_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_header_padding_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -2913,37 +2880,9 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _promo_main_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(120);
-/* harmony import */ var _promo_main_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_promo_main_scss__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(122);
+/* harmony import */ var _social_link_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(120);
+/* harmony import */ var _social_link_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_social_link_scss__WEBPACK_IMPORTED_MODULE_0__);
 
-
-
-swiper__WEBPACK_IMPORTED_MODULE_1__["default"].use([swiper__WEBPACK_IMPORTED_MODULE_1__["Autoplay"], swiper__WEBPACK_IMPORTED_MODULE_1__["Navigation"], swiper__WEBPACK_IMPORTED_MODULE_1__["Pagination"]]);
-
-const mainSlider = document.querySelector('.promo-main__slider');
-
-if (mainSlider) {
-  const newsSliderNolint = new swiper__WEBPACK_IMPORTED_MODULE_1__["default"](mainSlider, {
-    loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false,
-    },
-    slidesPerView: 1,
-    speed: 1000,
-    navigation: {
-      nextEl: '.promo-main__arrow--next',
-      prevEl: '.promo-main__arrow--prev',
-    },
-    pagination: {
-      el: '.promo-main__pagination',
-      type: 'bullets',
-      // bulletClass: 'promo-main__bullet',
-      // bulletActiveClass: 'promo-main__bullet--active',
-    },
-  });
-}
 
 
 /***/ }),
@@ -2977,9 +2916,75 @@ module.exports = content.locals || {};
 // extracted by mini-css-extract-plugin
 
 /***/ }),
-/* 122 */,
-/* 123 */,
-/* 124 */,
+/* 122 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _promo_main_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(123);
+/* harmony import */ var _promo_main_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_promo_main_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(125);
+
+
+
+swiper__WEBPACK_IMPORTED_MODULE_1__["default"].use([swiper__WEBPACK_IMPORTED_MODULE_1__["Autoplay"], swiper__WEBPACK_IMPORTED_MODULE_1__["Navigation"], swiper__WEBPACK_IMPORTED_MODULE_1__["Pagination"]]);
+
+const mainSlider = document.querySelector('.promo-main__slider');
+
+if (mainSlider) {
+  const newsSliderNolint = new swiper__WEBPACK_IMPORTED_MODULE_1__["default"](mainSlider, {
+    loop: true,
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false,
+    },
+    slidesPerView: 1,
+    speed: 1000,
+    navigation: {
+      nextEl: '.promo-main__arrow--next',
+      prevEl: '.promo-main__arrow--prev',
+    },
+    pagination: {
+      el: '.promo-main__pagination',
+      type: 'bullets',
+      // bulletClass: 'promo-main__bullet',
+      // bulletActiveClass: 'promo-main__bullet--active',
+    },
+  });
+}
+
+
+/***/ }),
+/* 123 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var api = __webpack_require__(25);
+            var content = __webpack_require__(124);
+
+            content = content.__esModule ? content.default : content;
+
+            if (typeof content === 'string') {
+              content = [[module.i, content, '']];
+            }
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = api(content, options);
+
+
+
+module.exports = content.locals || {};
+
+/***/ }),
+/* 124 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
 /* 125 */,
 /* 126 */,
 /* 127 */,
@@ -3068,70 +3073,17 @@ module.exports = content.locals || {};
 /* 210 */,
 /* 211 */,
 /* 212 */,
-/* 213 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _post_title_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(214);
-/* harmony import */ var _post_title_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_post_title_scss__WEBPACK_IMPORTED_MODULE_0__);
-
-
-
-/***/ }),
-/* 214 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var api = __webpack_require__(25);
-            var content = __webpack_require__(215);
-
-            content = content.__esModule ? content.default : content;
-
-            if (typeof content === 'string') {
-              content = [[module.i, content, '']];
-            }
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = api(content, options);
-
-
-
-module.exports = content.locals || {};
-
-/***/ }),
-/* 215 */
-/***/ (function(module, exports, __webpack_require__) {
-
-// extracted by mini-css-extract-plugin
-
-/***/ }),
+/* 213 */,
+/* 214 */,
+/* 215 */,
 /* 216 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _content_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(217);
-/* harmony import */ var _content_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_content_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _post_title_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(217);
+/* harmony import */ var _post_title_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_post_title_scss__WEBPACK_IMPORTED_MODULE_0__);
 
-
-const body = document.querySelector('body');
-const contentNav = document.querySelector('.content__nav');
-if (contentNav) {
-  const contentNavToggle = contentNav.querySelector('.content__nav-toggle');
-  contentNavToggle.addEventListener('click', () => {
-    if (contentNav.classList.contains('content__nav--active')) {
-      contentNav.classList.remove('content__nav--active');
-      body.classList.remove('static');
-    } else {
-      contentNav.classList.add('content__nav--active');
-      body.classList.add('static');
-    }
-  });
-}
 
 
 /***/ }),
@@ -3170,9 +3122,65 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _how_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(220);
+/* harmony import */ var _content_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(220);
+/* harmony import */ var _content_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_content_scss__WEBPACK_IMPORTED_MODULE_0__);
+
+
+const body = document.querySelector('body');
+const contentNav = document.querySelector('.content__nav');
+if (contentNav) {
+  const contentNavToggle = contentNav.querySelector('.content__nav-toggle');
+  contentNavToggle.addEventListener('click', () => {
+    if (contentNav.classList.contains('content__nav--active')) {
+      contentNav.classList.remove('content__nav--active');
+      body.classList.remove('static');
+    } else {
+      contentNav.classList.add('content__nav--active');
+      body.classList.add('static');
+    }
+  });
+}
+
+
+/***/ }),
+/* 220 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var api = __webpack_require__(25);
+            var content = __webpack_require__(221);
+
+            content = content.__esModule ? content.default : content;
+
+            if (typeof content === 'string') {
+              content = [[module.i, content, '']];
+            }
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = api(content, options);
+
+
+
+module.exports = content.locals || {};
+
+/***/ }),
+/* 221 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+/* 222 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _how_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(223);
 /* harmony import */ var _how_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_how_scss__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(122);
+/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(125);
 
 
 
@@ -3276,47 +3284,6 @@ if (promoSlider) {
 
 
 /***/ }),
-/* 220 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var api = __webpack_require__(25);
-            var content = __webpack_require__(221);
-
-            content = content.__esModule ? content.default : content;
-
-            if (typeof content === 'string') {
-              content = [[module.i, content, '']];
-            }
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = api(content, options);
-
-
-
-module.exports = content.locals || {};
-
-/***/ }),
-/* 221 */
-/***/ (function(module, exports, __webpack_require__) {
-
-// extracted by mini-css-extract-plugin
-
-/***/ }),
-/* 222 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _advantages_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(223);
-/* harmony import */ var _advantages_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_advantages_scss__WEBPACK_IMPORTED_MODULE_0__);
-
-
-
-/***/ }),
 /* 223 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3352,8 +3319,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _statistics_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(226);
-/* harmony import */ var _statistics_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_statistics_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _advantages_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(226);
+/* harmony import */ var _advantages_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_advantages_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3393,9 +3360,50 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _reviews_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(229);
+/* harmony import */ var _statistics_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(229);
+/* harmony import */ var _statistics_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_statistics_scss__WEBPACK_IMPORTED_MODULE_0__);
+
+
+
+/***/ }),
+/* 229 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var api = __webpack_require__(25);
+            var content = __webpack_require__(230);
+
+            content = content.__esModule ? content.default : content;
+
+            if (typeof content === 'string') {
+              content = [[module.i, content, '']];
+            }
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = api(content, options);
+
+
+
+module.exports = content.locals || {};
+
+/***/ }),
+/* 230 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+/* 231 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _reviews_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(232);
 /* harmony import */ var _reviews_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_reviews_scss__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(122);
+/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(125);
 
 
 
@@ -3445,47 +3453,6 @@ if (reviewsSlider) {
 
 
 /***/ }),
-/* 229 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var api = __webpack_require__(25);
-            var content = __webpack_require__(230);
-
-            content = content.__esModule ? content.default : content;
-
-            if (typeof content === 'string') {
-              content = [[module.i, content, '']];
-            }
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = api(content, options);
-
-
-
-module.exports = content.locals || {};
-
-/***/ }),
-/* 230 */
-/***/ (function(module, exports, __webpack_require__) {
-
-// extracted by mini-css-extract-plugin
-
-/***/ }),
-/* 231 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _seo_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(232);
-/* harmony import */ var _seo_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_seo_scss__WEBPACK_IMPORTED_MODULE_0__);
-
-
-
-/***/ }),
 /* 232 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -3521,8 +3488,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _article_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(235);
-/* harmony import */ var _article_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_article_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _seo_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(235);
+/* harmony import */ var _seo_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_seo_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3562,8 +3529,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _arrow_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(238);
-/* harmony import */ var _arrow_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_arrow_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _article_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(238);
+/* harmony import */ var _article_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_article_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3603,8 +3570,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _questions_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(241);
-/* harmony import */ var _questions_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_questions_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _arrow_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(241);
+/* harmony import */ var _arrow_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_arrow_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3644,8 +3611,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _vacancies_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(244);
-/* harmony import */ var _vacancies_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_vacancies_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _questions_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(244);
+/* harmony import */ var _questions_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_questions_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3685,8 +3652,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _error_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(247);
-/* harmony import */ var _error_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_error_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _vacancies_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(247);
+/* harmony import */ var _vacancies_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_vacancies_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3726,8 +3693,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _privacy_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(250);
-/* harmony import */ var _privacy_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_privacy_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _error_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(250);
+/* harmony import */ var _error_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_error_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3767,8 +3734,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _contacts_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(253);
-/* harmony import */ var _contacts_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_contacts_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _privacy_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(253);
+/* harmony import */ var _privacy_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_privacy_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3808,8 +3775,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _directions_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(256);
-/* harmony import */ var _directions_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_directions_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _contacts_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(256);
+/* harmony import */ var _contacts_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_contacts_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3849,8 +3816,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _copy_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(259);
-/* harmony import */ var _copy_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_copy_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _directions_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(259);
+/* harmony import */ var _directions_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_directions_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -3890,9 +3857,50 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _orders_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(262);
+/* harmony import */ var _copy_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(262);
+/* harmony import */ var _copy_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_copy_scss__WEBPACK_IMPORTED_MODULE_0__);
+
+
+
+/***/ }),
+/* 262 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var api = __webpack_require__(25);
+            var content = __webpack_require__(263);
+
+            content = content.__esModule ? content.default : content;
+
+            if (typeof content === 'string') {
+              content = [[module.i, content, '']];
+            }
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = api(content, options);
+
+
+
+module.exports = content.locals || {};
+
+/***/ }),
+/* 263 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+/* 264 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _orders_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(265);
 /* harmony import */ var _orders_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_orders_scss__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(122);
+/* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(125);
 
 
 
@@ -3942,67 +3950,6 @@ if (ordersSlider) {
 
 
 /***/ }),
-/* 262 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var api = __webpack_require__(25);
-            var content = __webpack_require__(263);
-
-            content = content.__esModule ? content.default : content;
-
-            if (typeof content === 'string') {
-              content = [[module.i, content, '']];
-            }
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = api(content, options);
-
-
-
-module.exports = content.locals || {};
-
-/***/ }),
-/* 263 */
-/***/ (function(module, exports, __webpack_require__) {
-
-// extracted by mini-css-extract-plugin
-
-/***/ }),
-/* 264 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _discount_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(265);
-/* harmony import */ var _discount_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_discount_scss__WEBPACK_IMPORTED_MODULE_0__);
-
-
-const discount = document.querySelector('.discount');
-if (discount) {
-  const button = discount.querySelector('.discount__button');
-  const ticket = discount.querySelector('.discount__content');
-
-  document.addEventListener('click', (evt) => {
-    if (evt.target !== ticket
-      && ticket.classList.contains('discount__content--active')
-      && evt.target !== button) {
-      ticket.classList.remove('discount__content--active');
-    }
-  });
-
-  button.addEventListener('click', () => {
-    if (window.innerWidth < 992) {
-      ticket.classList.toggle('discount__content--active');
-    }
-  });
-}
-
-
-/***/ }),
 /* 265 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4038,9 +3985,29 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _checkout_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(268);
-/* harmony import */ var _checkout_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_checkout_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _discount_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(268);
+/* harmony import */ var _discount_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_discount_scss__WEBPACK_IMPORTED_MODULE_0__);
 
+
+const discount = document.querySelector('.discount');
+if (discount) {
+  const button = discount.querySelector('.discount__button');
+  const ticket = discount.querySelector('.discount__content');
+
+  document.addEventListener('click', (evt) => {
+    if (evt.target !== ticket
+      && ticket.classList.contains('discount__content--active')
+      && evt.target !== button) {
+      ticket.classList.remove('discount__content--active');
+    }
+  });
+
+  button.addEventListener('click', () => {
+    if (window.innerWidth < 992) {
+      ticket.classList.toggle('discount__content--active');
+    }
+  });
+}
 
 
 /***/ }),
@@ -4079,8 +4046,9 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _flatpickr_calendar_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(271);
-/* harmony import */ var _flatpickr_calendar_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_flatpickr_calendar_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _checkout_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(271);
+/* harmony import */ var _checkout_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_checkout_scss__WEBPACK_IMPORTED_MODULE_0__);
+
 
 
 /***/ }),
@@ -4119,9 +4087,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _service_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(274);
-/* harmony import */ var _service_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_service_card_scss__WEBPACK_IMPORTED_MODULE_0__);
-
+/* harmony import */ var _flatpickr_calendar_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(274);
+/* harmony import */ var _flatpickr_calendar_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_flatpickr_calendar_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 /***/ }),
@@ -4160,8 +4127,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _transport_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(277);
-/* harmony import */ var _transport_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_transport_card_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _service_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(277);
+/* harmony import */ var _service_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_service_card_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -4201,24 +4168,9 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _document_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(280);
-/* harmony import */ var _document_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_document_card_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _transport_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(280);
+/* harmony import */ var _transport_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_transport_card_scss__WEBPACK_IMPORTED_MODULE_0__);
 
-
-const inner = document.querySelectorAll('.document-card__inner');
-
-window.addEventListener('load', () => {
-  inner.forEach((el) => {
-    const document = el.querySelector('img');
-    const documentHeight = document.naturalHeight;
-    const documentWidth = document.naturalWidth;
-    if (documentWidth > documentHeight) {
-      el.classList.add('document-card__inner--horizontal');
-    } else {
-      el.classList.remove('document-card__inner--horizontal');
-    }
-  });
-});
 
 
 /***/ }),
@@ -4257,9 +4209,24 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _how_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(283);
-/* harmony import */ var _how_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_how_card_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _document_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(283);
+/* harmony import */ var _document_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_document_card_scss__WEBPACK_IMPORTED_MODULE_0__);
 
+
+const inner = document.querySelectorAll('.document-card__inner');
+
+window.addEventListener('load', () => {
+  inner.forEach((el) => {
+    const document = el.querySelector('img');
+    const documentHeight = document.naturalHeight;
+    const documentWidth = document.naturalWidth;
+    if (documentWidth > documentHeight) {
+      el.classList.add('document-card__inner--horizontal');
+    } else {
+      el.classList.remove('document-card__inner--horizontal');
+    }
+  });
+});
 
 
 /***/ }),
@@ -4298,8 +4265,8 @@ module.exports = content.locals || {};
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _order_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(286);
-/* harmony import */ var _order_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_order_card_scss__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _how_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(286);
+/* harmony import */ var _how_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_how_card_scss__WEBPACK_IMPORTED_MODULE_0__);
 
 
 
@@ -4329,6 +4296,47 @@ module.exports = content.locals || {};
 
 /***/ }),
 /* 287 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+/* 288 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _order_card_scss__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(289);
+/* harmony import */ var _order_card_scss__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_order_card_scss__WEBPACK_IMPORTED_MODULE_0__);
+
+
+
+/***/ }),
+/* 289 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var api = __webpack_require__(25);
+            var content = __webpack_require__(290);
+
+            content = content.__esModule ? content.default : content;
+
+            if (typeof content === 'string') {
+              content = [[module.i, content, '']];
+            }
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = api(content, options);
+
+
+
+module.exports = content.locals || {};
+
+/***/ }),
+/* 290 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // extracted by mini-css-extract-plugin

@@ -436,9 +436,6 @@ const initFileLoadInput = (form, template) => {
     filesContainer.innerHTML = template;
     loadedFilesContainer.innerHTML = '';
     initFileLoadInput(`${form}`, template);
-    document.querySelectorAll('.recall__label--focused').forEach((label) => {
-      label.classList.remove('recall__label--focused');
-    });
   }, { once: true });
 
   cleaner.addEventListener('click', () => {

@@ -1,0 +1,26 @@
+mixin checkbox(props)
+
+  div.checkbox
+    label.checkbox__label
+      input(
+        class=props.mixin
+        type=props.type
+        id=props.id
+        name=props.name
+        required=props.required
+        checked=props.checked
+        value=props.value
+      ).visually-hidden
+
+      span.checkbox__box
+
+    div.checkbox__body
+      if props.icon
+        i.checkbox__icon
+
+      if props.text
+        span.checkbox__name!=props.text
+        
+      if props.link
+        div.checkbox__footer
+          a(href='#').checkbox__link=props.link
