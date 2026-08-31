@@ -99,6 +99,7 @@
       padding-right: 30px;
       padding-left: 30px;
     }
+
     @media(max-width: $phone) {
       margin-top: 30px;
       margin-right: -15px;
@@ -231,100 +232,118 @@
     grid-auto-flow: column;
     grid-column-gap: 10px;
 
-    svg {
-      transition: fill 0.3s;
-      fill: $grey-3;
-    }
+    // svg {
+    //   transition: fill 0.3s;
+    //   fill: $grey-3;
+    // }
 
-    &--phone {
-      @media(max-width: $tablet) {
+    // &--phone {
+    //   @media(max-width: $tablet) {
 
-        svg {
-          fill: #43d854;
-        }
-      }
+    //     svg {
+    //       fill: #43d854;
+    //     }
+    //   }
 
-      &:hover {
-        @media(min-width: $desktop-only) {
+    //   &:hover {
+    //     @media(min-width: $desktop-only) {
 
-          svg {
-            fill: #43d854;
-          }
-        }
-      }
-    }
+    //       svg {
+    //         fill: #43d854;
+    //       }
+    //     }
+    //   }
+    // }
 
-    &--mail {
-      @media(max-width: $tablet) {
+    // &--mail {
+    //   @media(max-width: $tablet) {
 
-        svg {
-          fill: #fcc740;
-        }
-      }
+    //     svg {
+    //       fill: #fcc740;
+    //     }
+    //   }
 
-      &:hover {
-        @media(min-width: $desktop-only) {
+    //   &:hover {
+    //     @media(min-width: $desktop-only) {
 
-          svg {
-            fill: #fcc740;
-          }
-        }
-      }
-    }
+    //       svg {
+    //         fill: #fcc740;
+    //       }
+    //     }
+    //   }
+    // }
 
-    &--whatsapp {
-      @media(max-width: $tablet) {
+    // &--whatsapp {
+    //   @media(max-width: $tablet) {
 
-        svg {
-          fill: #25d366;
-        }
-      }
+    //     svg {
+    //       fill: #25d366;
+    //     }
+    //   }
 
-      &:hover {
-        @media(min-width: $desktop-only) {
+    //   &:hover {
+    //     @media(min-width: $desktop-only) {
 
-          svg {
-            fill: #25d366;
-          }
-        }
-      }
-    }
+    //       svg {
+    //         fill: #25d366;
+    //       }
+    //     }
+    //   }
+    // }
 
-    &--telegram {
-      @media(max-width: $tablet) {
+    // &--telegram {
+    //   @media(max-width: $tablet) {
 
-        svg {
-          fill: #36ade1;
-        }
-      }
+    //     svg {
+    //       fill: #36ade1;
+    //     }
+    //   }
 
-      &:hover {
-        @media(min-width: $desktop-only) {
+    //   &:hover {
+    //     @media(min-width: $desktop-only) {
 
-          svg {
-            fill: #36ade1;
-          }
-        }
-      }
-    }
+    //       svg {
+    //         fill: #36ade1;
+    //       }
+    //     }
+    //   }
+    // }
 
-    &--viber {
-      @media(max-width: $tablet) {
+    // &--viber {
+    //   @media(max-width: $tablet) {
 
-        svg {
-          fill: #7f4da0;
-        }
-      }
+    //     svg {
+    //       fill: #7f4da0;
+    //     }
+    //   }
 
-      &:hover {
-        @media(min-width: $desktop-only) {
+    //   &:hover {
+    //     @media(min-width: $desktop-only) {
 
-          svg {
-            fill: #7f4da0;
-          }
-        }
-      }
-    }
+    //       svg {
+    //         fill: #7f4da0;
+    //       }
+    //     }
+    //   }
+    // }
+
+    // &--max {
+    //   @media(max-width: $tablet) {
+
+    //     svg {
+    //       fill: #9933DD;
+    //     }
+    //   }
+
+    //   &:hover {
+    //     @media(min-width: $desktop-only) {
+
+    //       svg {
+    //         fill: #9933DD;
+    //       }
+    //     }
+    //   }
+    // }
   }
 
   &__button {

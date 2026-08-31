@@ -96,4 +96,22 @@
       }
     }
   }
+
+  &--max {
+    @media(max-width: $tablet) {
+
+      svg {
+        fill: #9933DD;
+      }
+    }
+
+    &:hover {
+      @media(min-width: $desktop-only) {
+
+        svg {
+          fill: #9933DD;
+        }
+      }
+    }
+  }
 }

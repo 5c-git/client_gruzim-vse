@@ -2626,6 +2626,14 @@ input[type=number]::-webkit-outer-spin-button {
   .social-link--viber:hover svg {
     fill: #7f4da0; } }
 
+@media (max-width: 991px) {
+  .social-link--max svg {
+    fill: #9933DD; } }
+
+@media (min-width: 992px) {
+  .social-link--max:hover svg {
+    fill: #9933DD; } }
+
 /* stylelint-disable */
 /* stylelint-enable */
 .promo-main {
@@ -3305,39 +3313,6 @@ input[type=number]::-webkit-outer-spin-button {
     color: #323232;
     grid-auto-flow: column;
     grid-column-gap: 10px; }
-    .how__social-link svg {
-      transition: fill 0.3s;
-      fill: #bbbbbb; }
-    @media (max-width: 991px) {
-      .how__social-link--phone svg {
-        fill: #43d854; } }
-    @media (min-width: 992px) {
-      .how__social-link--phone:hover svg {
-        fill: #43d854; } }
-    @media (max-width: 991px) {
-      .how__social-link--mail svg {
-        fill: #fcc740; } }
-    @media (min-width: 992px) {
-      .how__social-link--mail:hover svg {
-        fill: #fcc740; } }
-    @media (max-width: 991px) {
-      .how__social-link--whatsapp svg {
-        fill: #25d366; } }
-    @media (min-width: 992px) {
-      .how__social-link--whatsapp:hover svg {
-        fill: #25d366; } }
-    @media (max-width: 991px) {
-      .how__social-link--telegram svg {
-        fill: #36ade1; } }
-    @media (min-width: 992px) {
-      .how__social-link--telegram:hover svg {
-        fill: #36ade1; } }
-    @media (max-width: 991px) {
-      .how__social-link--viber svg {
-        fill: #7f4da0; } }
-    @media (min-width: 992px) {
-      .how__social-link--viber:hover svg {
-        fill: #7f4da0; } }
   @media (max-width: 767px) {
     .how__button {
       width: 100%; } }
